@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2130994209679409157",
+    "created_at": "2026-12-10T15:46:44.000Z",
+    "display_text_range": [
+      9,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T16:46:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131053005776814463"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2041132403880816640",
+          "start": 0,
+          "username": "Nicevxs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131053005776814463",
+    "in_reply_to_user_id": "2041132403880816640",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130994209679409157",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Nicevxs 我把你当成另一个骂我的人的小号了 抱歉"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2130994200393158656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLP70zaEAA7wVr.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130994200347021312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZLP70oaEAAE1Fw.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2130994209679409157",
+        "created_at": "2026-12-10T15:46:44.000Z",
+        "display_text_range": [
+          9,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T16:46:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131053005776814463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2041132403880816640",
+              "start": 0,
+              "username": "Nicevxs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131053005776814463",
+        "in_reply_to_user_id": "2041132403880816640",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130994209679409157",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nicevxs 我把你当成另一个骂我的人的小号了 抱歉"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130994200393158656",
+            "3_2130994200347021312"
+          ]
+        },
+        "author_id": "2041132403880816640",
+        "conversation_id": "2130994209679409157",
+        "created_at": "2026-12-10T11:53:06.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:53:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130994209679409157"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GKCh3cVZTq",
+              "end": 50,
+              "expanded_url": "https://x.com/Nicevxs/status/2130994209679409157/photo/1",
+              "media_key": "3_2130994200393158656",
+              "start": 27,
+              "url": "https://t.co/GKCh3cVZTq"
+            },
+            {
+              "display_url": "pic.x.com/GKCh3cVZTq",
+              "end": 50,
+              "expanded_url": "https://x.com/Nicevxs/status/2130994209679409157/photo/2",
+              "media_key": "3_2130994200347021312",
+              "start": 27,
+              "url": "https://t.co/GKCh3cVZTq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130994209679409157",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130994200393158656"
+          },
+          {
+            "media_key": "3_2130994200347021312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "兄弟你为啥挂我呀为什么屏蔽我我没骂过你吧你咋了。。。 https://t.co/GKCh3cVZTq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire 偏爱 平平安安 静好\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2131053005776814463",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1796827296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 553,
+          "following_count": 273,
+          "like_count": 12955,
+          "listed_count": 0,
+          "media_count": 940,
+          "tweet_count": 6087
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-06T12:35:57.000Z",
+        "description": "",
+        "id": "2041132403880816640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130996442320064634",
+        "name": "错",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127533889006751745/dBX_PieD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 96,
+          "like_count": 76,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 51
+        },
+        "url": "",
+        "username": "Nicevxs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

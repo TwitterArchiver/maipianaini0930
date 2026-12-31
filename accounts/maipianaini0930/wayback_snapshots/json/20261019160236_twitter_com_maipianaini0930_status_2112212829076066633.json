@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2112212829076066633",
+    "created_at": "2026-10-19T16:02:36.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T17:02:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112212829076066633"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "109616781",
+          "start": 3,
+          "username": "diegoebarros"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112212829076066633",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1211
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111851240602677328",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @diegoebarros: La de la izquierda es de ayer, creo. Y es la que tanto está indignando a los de los puñitos apretados para decir las estu…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1216,
+        "media_key": "3_2111851232012771328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7NgaaXoAAelcU.jpg",
+        "width": 975
+      },
+      {
+        "height": 344,
+        "media_key": "3_2111851231995944960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7NgaWW4AADo6g.jpg",
+        "width": 286
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2112212829076066633",
+        "created_at": "2026-10-19T16:02:36.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T17:02:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112212829076066633"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "109616781",
+              "start": 3,
+              "username": "diegoebarros"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112212829076066633",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1211
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111851240602677328",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @diegoebarros: La de la izquierda es de ayer, creo. Y es la que tanto está indignando a los de los puñitos apretados para decir las estu…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111851232012771328",
+            "3_2111851231995944960"
+          ]
+        },
+        "author_id": "109616781",
+        "conversation_id": "2111851240602677328",
+        "created_at": "2026-10-18T16:05:46.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111851240602677328"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ulnQHMCRTi",
+              "end": 299,
+              "expanded_url": "https://x.com/diegoebarros/status/2111851240602677328/photo/1",
+              "media_key": "3_2111851232012771328",
+              "start": 276,
+              "url": "https://t.co/ulnQHMCRTi"
+            },
+            {
+              "display_url": "pic.x.com/ulnQHMCRTi",
+              "end": 299,
+              "expanded_url": "https://x.com/diegoebarros/status/2111851240602677328/photo/1",
+              "media_key": "3_2111851231995944960",
+              "start": 276,
+              "url": "https://t.co/ulnQHMCRTi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111851240602677328",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2111851232012771328"
+          },
+          {
+            "media_key": "3_2111851231995944960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 647,
+          "impression_count": 308757,
+          "like_count": 8011,
+          "quote_count": 38,
+          "reply_count": 56,
+          "retweet_count": 1211
+        },
+        "reply_settings": "everyone",
+        "text": "La de la izquierda es de ayer, creo. Y es la que tanto está indignando a los de los puñitos apretados para decir las estupideces racistas de siempre. La otra es de mayo de 1968. El mismo lugar, la Columna de Julio en La Bastilla. Por lo del contexto y el simbolismo. Siempre. https://t.co/ulnQHMCRTi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2112212829076066633",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1790150281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 527,
+          "following_count": 296,
+          "like_count": 12638,
+          "listed_count": 0,
+          "media_count": 907,
+          "tweet_count": 5904
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-01-29T17:32:23.000Z",
+        "description": "Bad hombre, dijo el Agente Naranja. Radical professor, apparently; Chair de algo. Ensino cousas at @saintxavier.",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 99,
+                "username": "saintxavier"
+              }
+            ]
+          }
+        },
+        "id": "109616781",
+        "is_identity_verified": false,
+        "location": "Chicago - Galiza - On Air",
+        "most_recent_tweet_id": "2112211696718872634",
+        "name": "Diego E. Barros",
+        "pinned_tweet_id": "695688595944812544",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/109616781/1599446644",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1784265478522781696/Yf1YSn3L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19184,
+          "following_count": 885,
+          "like_count": 39867,
+          "listed_count": 255,
+          "media_count": 13278,
+          "tweet_count": 181486
+        },
+        "url": "",
+        "username": "diegoebarros",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

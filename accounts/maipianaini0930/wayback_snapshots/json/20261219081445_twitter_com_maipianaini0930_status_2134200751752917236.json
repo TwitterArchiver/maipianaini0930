@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2134020892846174510",
+    "created_at": "2026-12-19T08:14:45.000Z",
+    "display_text_range": [
+      25,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T09:14:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134200751752917236"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1946471478184247297",
+          "start": 0,
+          "username": "zxndkbb"
+        },
+        {
+          "end": 24,
+          "id": "2121155346882592768",
+          "start": 9,
+          "username": "aixelaisonfire"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134200751752917236",
+    "in_reply_to_user_id": "1946471478184247297",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134128476940890287",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zxndkbb @aixelaisonfire 谢谢丸子！你也要幸福"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2134128476940890287].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2134128476940890287",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2134128476940890287"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2134020892846174510",
+        "created_at": "2026-12-19T08:14:45.000Z",
+        "display_text_range": [
+          25,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T09:14:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134200751752917236"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1946471478184247297",
+              "start": 0,
+              "username": "zxndkbb"
+            },
+            {
+              "end": 24,
+              "id": "2121155346882592768",
+              "start": 9,
+              "username": "aixelaisonfire"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134200751752917236",
+        "in_reply_to_user_id": "1946471478184247297",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134128476940890287",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zxndkbb @aixelaisonfire 谢谢丸子！你也要幸福"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2134200751752917236",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797338970",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 571,
+          "following_count": 274,
+          "like_count": 13096,
+          "listed_count": 0,
+          "media_count": 955,
+          "tweet_count": 6175
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-19T07:25:47.000Z",
+        "description": "我爱你们♡",
+        "id": "1946471478184247297",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2105938032864207106",
+        "name": "Maruko♪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1946471478184247297/1781621516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066532591923286016/vCfyyfMV_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 28,
+          "following_count": 136,
+          "like_count": 2668,
+          "listed_count": 0,
+          "media_count": 148,
+          "tweet_count": 876
+        },
+        "url": "",
+        "username": "zxndkbb",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-13T08:19:30.000Z",
+        "description": "🐠@maipianaini0930",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "2121155346882592768",
+        "is_identity_verified": false,
+        "location": "一具艳尸",
+        "most_recent_tweet_id": "2134196697689739494",
+        "name": "剪目虫绮口预言",
+        "pinned_tweet_id": "2121157929265217574",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2121155346882592768/1795439689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126651267133169664/UWBhBe2n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 179,
+          "following_count": 162,
+          "like_count": 3864,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 434
+        },
+        "url": "",
+        "username": "aixelaisonfire",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

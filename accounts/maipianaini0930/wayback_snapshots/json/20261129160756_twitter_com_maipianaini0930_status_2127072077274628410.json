@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2126796252516155796",
+    "created_at": "2026-11-29T16:07:56.000Z",
+    "display_text_range": [
+      17,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T17:07:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127072077274628410"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1385206009065394182",
+          "start": 0,
+          "username": "chronic_clinic_"
+        },
+        {
+          "end": 26,
+          "id": "1587790416057077760",
+          "start": 17,
+          "username": "musk_xxl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127072077274628410",
+    "in_reply_to_user_id": "1385206009065394182",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126796252516155796",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chronic_clinic_ @musk_xxl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 967,
+        "media_key": "3_2126796240566587392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYPl6ZybkAA6Swh.jpg",
+        "width": 974
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2126796252516155796",
+        "created_at": "2026-11-29T16:07:56.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:07:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127072077274628410"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1385206009065394182",
+              "start": 0,
+              "username": "chronic_clinic_"
+            },
+            {
+              "end": 26,
+              "id": "1587790416057077760",
+              "start": 17,
+              "username": "musk_xxl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127072077274628410",
+        "in_reply_to_user_id": "1385206009065394182",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126796252516155796",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chronic_clinic_ @musk_xxl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126796240566587392"
+          ]
+        },
+        "author_id": "1385206009065394182",
+        "conversation_id": "2126796252516155796",
+        "created_at": "2026-11-28T21:51:55.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T22:51:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126796252516155796"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Np6jJ0DmWS",
+              "end": 23,
+              "expanded_url": "https://x.com/chronic_clinic_/status/2126796252516155796/photo/1",
+              "media_key": "3_2126796240566587392",
+              "start": 0,
+              "url": "https://t.co/Np6jJ0DmWS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126796252516155796",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126796240566587392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 3572,
+          "like_count": 223,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/Np6jJ0DmWS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2127072077274628410",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 542,
+          "following_count": 277,
+          "like_count": 12949,
+          "listed_count": 0,
+          "media_count": 937,
+          "tweet_count": 6068
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-04-22T12:17:17.000Z",
+        "description": "bootleg images",
+        "id": "1385206009065394182",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127044065808298496",
+        "name": "bootleg_images_bot(twee!:void(0)-+****",
+        "pinned_tweet_id": "1574410887343247361",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1385206009065394182/1639245587",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1469922937281003522/oM4N6cRO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27130,
+          "following_count": 1,
+          "like_count": 10709,
+          "listed_count": 78,
+          "media_count": 8977,
+          "tweet_count": 9027
+        },
+        "url": "",
+        "username": "chronic_clinic_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-02T12:55:22.000Z",
+        "description": "业余的。\n不要对我抱有很大的期待。\n🚪288 - +∞",
+        "id": "1587790416057077760",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127042498757578784",
+        "name": "Purify",
+        "pinned_tweet_id": "2067132317928464513",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1587790416057077760/1779062316",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126224271655780352/KbKf3Z-Q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 71,
+          "following_count": 483,
+          "like_count": 10945,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 1639
+        },
+        "url": "",
+        "username": "musk_xxl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

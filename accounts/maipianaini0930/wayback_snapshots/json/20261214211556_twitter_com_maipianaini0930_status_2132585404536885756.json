@@ -1,0 +1,478 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2132585404536885756",
+    "created_at": "2026-12-14T21:15:56.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T22:15:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132585404536885756"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kkkkkkkkkkrxn8…",
+          "end": 78,
+          "expanded_url": "https://twitter.com/kkkkkkkkkkrxn8/status/2132584008555143487",
+          "start": 55,
+          "url": "https://t.co/B5PwkBM3UY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132585404536885756",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132584008555143487",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "本人坚决拥护共产党领导  他这种人或许才该被束缚带绑着在精神病院孤独终老 也希望提升改善一下精神卫生治疗水平 https://t.co/B5PwkBM3UY"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 864,
+        "media_key": "3_2132583998807494656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZh12RaaUAAGxko.jpg",
+        "width": 1222
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2132585404536885756",
+        "created_at": "2026-12-14T21:15:56.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T22:15:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132585404536885756"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kkkkkkkkkkrxn8…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/kkkkkkkkkkrxn8/status/2132584008555143487",
+              "start": 55,
+              "url": "https://t.co/B5PwkBM3UY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132585404536885756",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132584008555143487",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "本人坚决拥护共产党领导  他这种人或许才该被束缚带绑着在精神病院孤独终老 也希望提升改善一下精神卫生治疗水平 https://t.co/B5PwkBM3UY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132583998807494656"
+          ]
+        },
+        "author_id": "2128438292290883584",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2132581716216947147",
+        "created_at": "2026-12-14T21:10:23.000Z",
+        "display_text_range": [
+          31,
+          170
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T22:10:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132584008555143487"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1990083055231631361",
+              "start": 0,
+              "username": "misaki091224"
+            },
+            {
+              "end": 30,
+              "id": "1987138845058736133",
+              "start": 14,
+              "username": "maipianaini0930"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WXHJhjWdhL",
+              "end": 194,
+              "expanded_url": "https://x.com/kkkkkkkkkkrxn8/status/2132584008555143487/photo/1",
+              "media_key": "3_2132583998807494656",
+              "start": 171,
+              "url": "https://t.co/WXHJhjWdhL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132584008555143487",
+        "in_reply_to_user_id": "1990083055231631361",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132583998807494656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132582769360531486",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@misaki091224 @maipianaini0930 來拱那糞坑泥地裡當個蛤蟆奴下奴口老是磕頭跪臉乾你娘那黑森林騷爛貨肛交滿口噴糞一蛆蟲流膿死逼小臟娃牙牙學語給祖宗爹看你賤媽妓奴種逼血的擼逼逼小臟娃牙牙學語給祖宗爹看你賤媽妓奴種逼血的擼逼逼賤種支那苟延殘喘癱地板上臭逼那紅腫陰蒂滾回大陸平台，習近平允許你翻牆嗎，管不住賤喉嚨撕爛餵狗 https://t.co/WXHJhjWdhL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2132585404536885756",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797189262",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 549,
+          "following_count": 269,
+          "like_count": 12978,
+          "listed_count": 0,
+          "media_count": 945,
+          "tweet_count": 6121
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-03T10:38:33.000Z",
+        "description": "支那婊子滾",
+        "id": "2128438292290883584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132584008555143487",
+        "name": "鉿基蜜鼠鼠跑島",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128439712104730624/YVmdMBZ6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 2,
+          "like_count": 69,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 371
+        },
+        "url": "",
+        "username": "kkkkkkkkkkrxn8",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-16T15:45:32.000Z",
+        "description": "胭芷慟",
+        "id": "1990083055231631361",
+        "is_identity_verified": false,
+        "location": "恨是唯一完整的残缺",
+        "most_recent_tweet_id": "2132584995227308119",
+        "name": "叫我不知道就好",
+        "pinned_tweet_id": "2122409692727271688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1990083055231631361/1781402845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112752099037741057/esNC8YKU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 204,
+          "following_count": 74,
+          "like_count": 8967,
+          "listed_count": 1,
+          "media_count": 570,
+          "tweet_count": 5614
+        },
+        "url": "",
+        "username": "misaki091224",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

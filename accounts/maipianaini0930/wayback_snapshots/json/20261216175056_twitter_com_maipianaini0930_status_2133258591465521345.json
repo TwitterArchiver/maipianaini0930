@@ -1,0 +1,178 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2133258591465521345",
+    "created_at": "2026-12-16T17:50:56.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T18:50:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2133258591465521345"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2121155346882592768",
+          "start": 0,
+          "username": "aixelaisonfire"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133258591465521345",
+    "in_reply_to_user_id": "2121155346882592768",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "@aixelaisonfire 怎么就这样彼此相爱呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2133258591465521345",
+        "created_at": "2026-12-16T17:50:56.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T18:50:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133258591465521345"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2121155346882592768",
+              "start": 0,
+              "username": "aixelaisonfire"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133258591465521345",
+        "in_reply_to_user_id": "2121155346882592768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@aixelaisonfire 怎么就这样彼此相爱呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2133258591465521345",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797338970",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 552,
+          "following_count": 270,
+          "like_count": 13000,
+          "listed_count": 0,
+          "media_count": 947,
+          "tweet_count": 6138
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-13T08:19:30.000Z",
+        "description": "🐠@maipianaini0930",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "2121155346882592768",
+        "is_identity_verified": false,
+        "location": "圣娼二象性",
+        "most_recent_tweet_id": "2133245682949759002",
+        "name": "剪目虫绮口预言",
+        "pinned_tweet_id": "2121157929265217574",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2121155346882592768/1795439689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126651267133169664/UWBhBe2n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 169,
+          "following_count": 158,
+          "like_count": 3585,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 394
+        },
+        "url": "",
+        "username": "aixelaisonfire",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

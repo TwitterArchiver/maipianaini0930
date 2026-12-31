@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120266252870615040",
+        "3_2120266252849651712"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2119749776002764965",
+    "created_at": "2026-11-10T21:24:03.000Z",
+    "display_text_range": [
+      12,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T22:24:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120266257962508591"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1481172876589821952",
+          "start": 0,
+          "username": "Easter_buny"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OS0YRMCQhB",
+          "end": 36,
+          "expanded_url": "https://x.com/maipianaini0930/status/2120266257962508591/photo/1",
+          "media_key": "3_2120266252870615040",
+          "start": 13,
+          "url": "https://t.co/OS0YRMCQhB"
+        },
+        {
+          "display_url": "pic.x.com/OS0YRMCQhB",
+          "end": 36,
+          "expanded_url": "https://x.com/maipianaini0930/status/2120266257962508591/photo/1",
+          "media_key": "3_2120266252849651712",
+          "start": 13,
+          "url": "https://t.co/OS0YRMCQhB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120266257962508591",
+    "in_reply_to_user_id": "1481172876589821952",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2120266252870615040"
+      },
+      {
+        "media_key": "3_2120266252849651712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119749776002764965",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Easter_buny https://t.co/OS0YRMCQhB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 604,
+        "media_key": "3_2120266252870615040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyy7F-aAAAqm2o.jpg",
+        "width": 453
+      },
+      {
+        "height": 320,
+        "media_key": "3_2120266252849651712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyy7F5aIAAc80X.jpg",
+        "width": 240
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119749765273624576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrdLjvaIAAdwMR.jpg",
+        "width": 1702
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120266252870615040",
+            "3_2120266252849651712"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2119749776002764965",
+        "created_at": "2026-11-10T21:24:03.000Z",
+        "display_text_range": [
+          12,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T22:24:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120266257962508591"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1481172876589821952",
+              "start": 0,
+              "username": "Easter_buny"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OS0YRMCQhB",
+              "end": 36,
+              "expanded_url": "https://x.com/maipianaini0930/status/2120266257962508591/photo/1",
+              "media_key": "3_2120266252870615040",
+              "start": 13,
+              "url": "https://t.co/OS0YRMCQhB"
+            },
+            {
+              "display_url": "pic.x.com/OS0YRMCQhB",
+              "end": 36,
+              "expanded_url": "https://x.com/maipianaini0930/status/2120266257962508591/photo/1",
+              "media_key": "3_2120266252849651712",
+              "start": 13,
+              "url": "https://t.co/OS0YRMCQhB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120266257962508591",
+        "in_reply_to_user_id": "1481172876589821952",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2120266252870615040"
+          },
+          {
+            "media_key": "3_2120266252849651712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119749776002764965",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Easter_buny https://t.co/OS0YRMCQhB"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119749765273624576"
+          ]
+        },
+        "author_id": "1481172876589821952",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2119749776002764965",
+        "created_at": "2026-11-09T11:11:44.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T12:11:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119749776002764965"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XolTfzC98E",
+              "end": 27,
+              "expanded_url": "https://x.com/Easter_buny/status/2119749776002764965/photo/1",
+              "media_key": "3_2119749765273624576",
+              "start": 4,
+              "url": "https://t.co/XolTfzC98E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119749776002764965",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119749765273624576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1027,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "回归！ https://t.co/XolTfzC98E"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n@konakona1o\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              },
+              {
+                "end": 24,
+                "start": 13,
+                "username": "konakona1o"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2120266257962508591",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119166763359485952/0ZjKqR9m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 538,
+          "following_count": 287,
+          "like_count": 12831,
+          "listed_count": 0,
+          "media_count": 925,
+          "tweet_count": 6011
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-01-12T07:55:43.000Z",
+        "description": "If I love you less, will you love me more?",
+        "id": "1481172876589821952",
+        "is_identity_verified": false,
+        "location": "地狱 ",
+        "most_recent_tweet_id": "2120159969706381528",
+        "name": "buny",
+        "pinned_tweet_id": "2053423562250465515",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1481172876589821952/1785943172",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065339877789724672/EArQgT61_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9433,
+          "following_count": 1409,
+          "like_count": 73321,
+          "listed_count": 11,
+          "media_count": 3267,
+          "tweet_count": 20632
+        },
+        "url": "",
+        "username": "Easter_buny",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2129604205044543530",
+    "created_at": "2026-12-07T06:03:56.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T07:03:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129819176999276756"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2052771960225243136",
+          "start": 0,
+          "username": "pillsandblood"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129819176999276756",
+    "in_reply_to_user_id": "2052771960225243136",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129604205044543530",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pillsandblood 典型中国人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2129604205044543530",
+        "created_at": "2026-12-07T06:03:56.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T07:03:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129819176999276756"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2052771960225243136",
+              "start": 0,
+              "username": "pillsandblood"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129819176999276756",
+        "in_reply_to_user_id": "2052771960225243136",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129604205044543530",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pillsandblood 典型中国人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052771960225243136",
+        "conversation_id": "2129604205044543530",
+        "created_at": "2026-12-06T15:49:43.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T16:49:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129604205044543530"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/musk_xxl/statu…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/musk_xxl/status/2129581041405108251",
+              "start": 5,
+              "url": "https://t.co/V7zwJVYx4s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129604205044543530",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 167,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129581041405108251",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这人咋了 https://t.co/V7zwJVYx4s"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2129819176999276756",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 271,
+          "like_count": 12944,
+          "listed_count": 0,
+          "media_count": 935,
+          "tweet_count": 6063
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-08T15:28:41.000Z",
+        "description": "我认出了自己，但我并不了解自己\nmy beloved twin💗👽@0nemoresec \n🌰💞👽共号里推@0nemoremin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 44,
+                "start": 33,
+                "username": "0nemoresec"
+              },
+              {
+                "end": 64,
+                "start": 53,
+                "username": "0nemoremin"
+              }
+            ]
+          }
+        },
+        "id": "2052771960225243136",
+        "is_identity_verified": false,
+        "location": "000",
+        "most_recent_tweet_id": "2129796625879232686",
+        "name": "リジー 3.0",
+        "pinned_tweet_id": "2091576086018888056",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052771960225243136/1786828907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088267883109568512/R3RpywA6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 235,
+          "following_count": 217,
+          "like_count": 1065,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 443
+        },
+        "url": "",
+        "username": "pillsandblood",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

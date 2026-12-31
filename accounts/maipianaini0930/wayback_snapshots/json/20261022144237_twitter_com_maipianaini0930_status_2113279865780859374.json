@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2113279865780859374",
+    "created_at": "2026-10-22T14:42:37.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T15:42:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113279865780859374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1282256647600078848",
+          "start": 3,
+          "username": "spycraft101"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113279865780859374",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113208745820106998",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @spycraft101: The Soviet Union developed laser pistols in the 1980s for use by their cosmonauts to disable American spy satellites in or…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 389,
+        "media_key": "3_2109636567404888064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbvR91XwAAfLSk.png",
+        "width": 486
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2113279865780859374",
+        "created_at": "2026-10-22T14:42:37.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T15:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113279865780859374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1282256647600078848",
+              "start": 3,
+              "username": "spycraft101"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113279865780859374",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113208745820106998",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @spycraft101: The Soviet Union developed laser pistols in the 1980s for use by their cosmonauts to disable American spy satellites in or…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109636567404888064"
+          ]
+        },
+        "author_id": "1282256647600078848",
+        "conversation_id": "2113208745820106998",
+        "created_at": "2026-10-22T10:00:01.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T11:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113208745820106998"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/935k3dS1eC",
+              "end": 299,
+              "expanded_url": "https://x.com/spycraft101/status/2113208745820106998/photo/1",
+              "media_key": "3_2109636567404888064",
+              "start": 276,
+              "url": "https://t.co/935k3dS1eC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113208745820106998",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2109636567404888064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 2074,
+                "start": 2064,
+                "tag": "cosmonaut"
+              },
+              {
+                "end": 2081,
+                "start": 2075,
+                "tag": "space"
+              },
+              {
+                "end": 2088,
+                "start": 2082,
+                "tag": "laser"
+              },
+              {
+                "end": 2094,
+                "start": 2089,
+                "tag": "ussr"
+              },
+              {
+                "end": 2103,
+                "start": 2095,
+                "tag": "coldwar"
+              }
+            ]
+          },
+          "text": "The Soviet Union developed laser pistols in the 1980s for use by their cosmonauts to disable American spy satellites in orbit.\n\nIn 1971 the Soviet government saw development of the American space shuttle as a vehicle intended to capture spy satellites out of orbit or even to carry a nuclear warhead into space in order to bomb Moscow with no warning. Soviet scientists immediately began developing countermeasures to this perceived weaponization of near space by the United States.\n\nScientists at the Military Academy of the Strategic Missile Forces in Moscow designed and tested two different pistols. Initial requirements were for a laser that could burn through an American astronaut’s space suit, disable satellite optical instruments, and even function as a cauterizer for any wounds suffered by the cosmonauts. They created a prototype which met these requirements using a fiber optic cable as a laser resonator but was several meters long. What was needed was a pistol-sized weapon that could be used within the confines of one of the planned Salyut space battle stations.\n\nThe first pistol design partially met this need by winding the fiber optic cable around a spool to reduce its overall length and developing one-time-use flash lamps the size and shape of 10mm bullets. The flash lamps were filled with zirconium foil and pure oxygen and ignited by a tungsten-rhenium filament, producing a 10-millisecond flash of light that generated up to five joules of energy on target. The breech of the pistol tilted up to expel the used flash lamp, and the next one was loaded from the 8-shot magazine in the grip via a bolt action lever.\n\nThe laser could be safely fired through the windows of Soviet spacecraft when targeting American optical instruments. The second design was a semiautomatic pistol which held six flash lamps in a revolving cylinder, allowing for faster follow-up shots.\n\nThere is no record of either pistol ever making it into orbit with Soviet cosmonauts and the project was shelved in 1989. It was not revealed to the world until 2011.\n\n#cosmonaut #space #laser #ussr #coldwar"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 2091,
+          "like_count": 64,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "The Soviet Union developed laser pistols in the 1980s for use by their cosmonauts to disable American spy satellites in orbit.\n\nIn 1971 the Soviet government saw development of the American space shuttle as a vehicle intended to capture spy satellites out of orbit or even to https://t.co/935k3dS1eC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2113279865780859374",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1790150281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 295,
+          "like_count": 12676,
+          "listed_count": 0,
+          "media_count": 909,
+          "tweet_count": 5925
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-07-12T10:13:14.000Z",
+        "description": "Welcome to your clandestine classroom.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/spycraft101",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/spycraft101",
+                "start": 0,
+                "url": "https://t.co/eweMuy0yu5"
+              }
+            ]
+          }
+        },
+        "id": "1282256647600078848",
+        "is_identity_verified": true,
+        "location": "Virginia, USA",
+        "most_recent_tweet_id": "2113269153456959816",
+        "name": "Spycraft101",
+        "pinned_tweet_id": "2106495422361448861",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1282256647600078848/1600334496",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1992387462509789185/GJSTwuVl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11692,
+          "following_count": 189,
+          "like_count": 11728,
+          "listed_count": 44,
+          "media_count": 694,
+          "tweet_count": 1148
+        },
+        "url": "https://t.co/eweMuy0yu5",
+        "username": "spycraft101",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

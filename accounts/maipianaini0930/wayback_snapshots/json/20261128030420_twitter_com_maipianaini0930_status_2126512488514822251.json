@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126468115877797888"
+      ],
+      "media_source_tweet_id": [
+        "2126468118180413599"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2126512488514822251",
+    "created_at": "2026-11-28T03:04:20.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T04:04:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126512488514822251"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1444978938187591680",
+          "start": 3,
+          "username": "internetpreai"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IsRkDZJIGL",
+          "end": 90,
+          "expanded_url": "https://x.com/internetpreai/status/2126468118180413599/photo/1",
+          "media_key": "3_2126468115877797888",
+          "start": 67,
+          "url": "https://t.co/IsRkDZJIGL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126512488514822251",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2126468115877797888"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 285
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126468118180413599",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @internetpreai: mugshots of people who got caught huffing paint https://t.co/IsRkDZJIGL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1144,
+        "media_key": "3_2126468115877797888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK7fCEXIAAVGRR.jpg",
+        "width": 1157
+      },
+      {
+        "height": 1057,
+        "media_key": "3_2126468115147997184",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK7e_WXQAAtYNr.jpg",
+        "width": 1068
+      },
+      {
+        "height": 1144,
+        "media_key": "3_2126468115680673792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK7fBVXQAAkZBJ.jpg",
+        "width": 1157
+      },
+      {
+        "height": 1144,
+        "media_key": "3_2126468115244445696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK7e_tW8AAhQwW.jpg",
+        "width": 1157
+      },
+      {
+        "height": 1135,
+        "media_key": "3_2126468115147972608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK7e_WW4AA_xfI.jpg",
+        "width": 1148
+      },
+      {
+        "height": 1140,
+        "media_key": "3_2126468115089219584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYK7e_IWYAAHYRK.jpg",
+        "width": 1153
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126468115877797888"
+          ],
+          "media_source_tweet_id": [
+            "2126468118180413599"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2126512488514822251",
+        "created_at": "2026-11-28T03:04:20.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:04:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126512488514822251"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1444978938187591680",
+              "start": 3,
+              "username": "internetpreai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IsRkDZJIGL",
+              "end": 90,
+              "expanded_url": "https://x.com/internetpreai/status/2126468118180413599/photo/1",
+              "media_key": "3_2126468115877797888",
+              "start": 67,
+              "url": "https://t.co/IsRkDZJIGL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126512488514822251",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2126468115877797888"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 285
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126468118180413599",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @internetpreai: mugshots of people who got caught huffing paint https://t.co/IsRkDZJIGL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126468115877797888",
+            "3_2126468115147997184",
+            "3_2126468115680673792",
+            "3_2126468115244445696",
+            "3_2126468115147972608",
+            "3_2126468115089219584"
+          ]
+        },
+        "author_id": "1444978938187591680",
+        "conversation_id": "2126468118180413599",
+        "created_at": "2026-11-28T00:08:01.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T01:08:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126468118180413599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IsRkDZJIGL",
+              "end": 71,
+              "expanded_url": "https://x.com/internetpreai/status/2126468118180413599/photo/1",
+              "media_key": "3_2126468115877797888",
+              "start": 48,
+              "url": "https://t.co/IsRkDZJIGL"
+            },
+            {
+              "display_url": "pic.x.com/IsRkDZJIGL",
+              "end": 71,
+              "expanded_url": "https://x.com/internetpreai/status/2126468118180413599/photo/2",
+              "media_key": "3_2126468115147997184",
+              "start": 48,
+              "url": "https://t.co/IsRkDZJIGL"
+            },
+            {
+              "display_url": "pic.x.com/IsRkDZJIGL",
+              "end": 71,
+              "expanded_url": "https://x.com/internetpreai/status/2126468118180413599/photo/3",
+              "media_key": "3_2126468115680673792",
+              "start": 48,
+              "url": "https://t.co/IsRkDZJIGL"
+            },
+            {
+              "display_url": "pic.x.com/IsRkDZJIGL",
+              "end": 71,
+              "expanded_url": "https://x.com/internetpreai/status/2126468118180413599/photo/4",
+              "media_key": "3_2126468115244445696",
+              "start": 48,
+              "url": "https://t.co/IsRkDZJIGL"
+            },
+            {
+              "display_url": "pic.x.com/IsRkDZJIGL",
+              "end": 71,
+              "expanded_url": "https://x.com/internetpreai/status/2126468118180413599/photo/5",
+              "media_key": "3_2126468115147972608",
+              "start": 48,
+              "url": "https://t.co/IsRkDZJIGL"
+            },
+            {
+              "display_url": "pic.x.com/IsRkDZJIGL",
+              "end": 71,
+              "expanded_url": "https://x.com/internetpreai/status/2126468118180413599/photo/6",
+              "media_key": "3_2126468115089219584",
+              "start": 48,
+              "url": "https://t.co/IsRkDZJIGL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126468118180413599",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2126468115877797888"
+          },
+          {
+            "media_key": "3_2126468115147997184"
+          },
+          {
+            "media_key": "3_2126468115680673792"
+          },
+          {
+            "media_key": "3_2126468115244445696"
+          },
+          {
+            "media_key": "3_2126468115147972608"
+          },
+          {
+            "media_key": "3_2126468115089219584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 670,
+          "impression_count": 228223,
+          "like_count": 6060,
+          "quote_count": 47,
+          "reply_count": 85,
+          "retweet_count": 285
+        },
+        "reply_settings": "everyone",
+        "text": "mugshots of people who got caught huffing paint https://t.co/IsRkDZJIGL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2126512488514822251",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120825267191242752/LZT0fA6u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 541,
+          "following_count": 277,
+          "like_count": 12928,
+          "listed_count": 0,
+          "media_count": 939,
+          "tweet_count": 6065
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-04T10:53:29.000Z",
+        "description": "nostalgic about everything, some interesting history too | dm for promos | @historyovsports for sports!",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 91,
+                "start": 75,
+                "username": "historyovsports"
+              }
+            ]
+          }
+        },
+        "id": "1444978938187591680",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126468118180413599",
+        "name": "nostalgia & history",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096296808729186306/YPFTW33c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579415,
+          "following_count": 247,
+          "like_count": 4110,
+          "listed_count": 608,
+          "media_count": 1103,
+          "tweet_count": 1135
+        },
+        "url": "",
+        "username": "internetpreai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

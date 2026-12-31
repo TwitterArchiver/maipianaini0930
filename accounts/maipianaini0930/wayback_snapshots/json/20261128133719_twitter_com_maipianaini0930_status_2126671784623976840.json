@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126368596133548032"
+      ],
+      "media_source_tweet_id": [
+        "2126368601112551574"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2126671784623976840",
+    "created_at": "2026-11-28T13:37:19.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T14:37:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126671784623976840"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1926784654863929345",
+          "start": 3,
+          "username": "lucymydear"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/uScf3q69Tv",
+          "end": 51,
+          "expanded_url": "https://x.com/lucymydear/status/2126368601112551574/photo/1",
+          "media_key": "3_2126368596133548032",
+          "start": 28,
+          "url": "https://t.co/uScf3q69Tv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126671784623976840",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2126368596133548032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126368601112551574",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lucymydear: I miss this https://t.co/uScf3q69Tv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1429,
+        "media_key": "3_2126368596133548032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYJg-OIWEAAamnN.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126368596133548032"
+          ],
+          "media_source_tweet_id": [
+            "2126368601112551574"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2126671784623976840",
+        "created_at": "2026-11-28T13:37:19.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T14:37:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126671784623976840"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1926784654863929345",
+              "start": 3,
+              "username": "lucymydear"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/uScf3q69Tv",
+              "end": 51,
+              "expanded_url": "https://x.com/lucymydear/status/2126368601112551574/photo/1",
+              "media_key": "3_2126368596133548032",
+              "start": 28,
+              "url": "https://t.co/uScf3q69Tv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126671784623976840",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2126368596133548032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126368601112551574",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lucymydear: I miss this https://t.co/uScf3q69Tv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126368596133548032"
+          ]
+        },
+        "author_id": "1926784654863929345",
+        "conversation_id": "2126368601112551574",
+        "created_at": "2026-11-27T17:32:35.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T18:32:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126368601112551574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uScf3q69Tv",
+              "end": 35,
+              "expanded_url": "https://x.com/lucymydear/status/2126368601112551574/photo/1",
+              "media_key": "3_2126368596133548032",
+              "start": 12,
+              "url": "https://t.co/uScf3q69Tv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126368601112551574",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2126368596133548032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 282,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "I miss this https://t.co/uScf3q69Tv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2126671784623976840",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 541,
+          "following_count": 277,
+          "like_count": 12942,
+          "listed_count": 0,
+          "media_count": 937,
+          "tweet_count": 6063
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-25T23:37:37.000Z",
+        "description": "psych mod girl #drugtwt #edtwt #beatlestwt very normal about John Lennon",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 23,
+                "start": 15,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 30,
+                "start": 24,
+                "tag": "edtwt"
+              },
+              {
+                "end": 42,
+                "start": 31,
+                "tag": "beatlestwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "exstasia.straw.page",
+                "end": 23,
+                "expanded_url": "http://exstasia.straw.page",
+                "start": 0,
+                "url": "https://t.co/Vgotvz0nzo"
+              }
+            ]
+          }
+        },
+        "id": "1926784654863929345",
+        "is_identity_verified": false,
+        "location": "23 🇲🇽 ☮︎ bmi fat",
+        "most_recent_tweet_id": "2126368601112551574",
+        "name": "#9 dream",
+        "pinned_tweet_id": "2029923625810210900",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1926784654863929345/1776904251",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103030064031940608/V-z0nXSa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 650,
+          "following_count": 355,
+          "like_count": 17850,
+          "listed_count": 0,
+          "media_count": 674,
+          "tweet_count": 2517
+        },
+        "url": "https://t.co/Vgotvz0nzo",
+        "username": "lucymydear",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

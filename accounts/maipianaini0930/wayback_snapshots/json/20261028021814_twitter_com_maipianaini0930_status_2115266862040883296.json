@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1724861074774556672"
+      ],
+      "media_source_tweet_id": [
+        "1724861090985586716"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2115266862040883296",
+    "created_at": "2026-10-28T02:18:14.000Z",
+    "display_text_range": [
+      0,
+      76
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T03:18:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115266862040883296"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2430796532",
+          "start": 3,
+          "username": "WeedPorns"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/zxVErXICjn",
+          "end": 76,
+          "expanded_url": "https://x.com/WeedPorns/status/1724861090985586716/video/1",
+          "media_key": "7_1724861074774556672",
+          "start": 53,
+          "url": "https://t.co/zxVErXICjn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115266862040883296",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "7_1724861074774556672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2144
+    },
+    "referenced_tweets": [
+      {
+        "id": "1724861090985586716",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @WeedPorns: First time hitting the bong went well https://t.co/zxVErXICjn"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 8933,
+        "height": 598,
+        "media_key": "7_1724861074774556672",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1724861074774556672/pu/img/mDMzLJe_feQI8Y5U.jpg",
+        "public_metrics": {
+          "view_count": 1160562
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1724861074774556672/pu/vid/avc1/320x398/osA8cqu4lg603mlj.mp4?tag=12"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1724861074774556672/pu/vid/avc1/480x598/bkImeevOKbbZ9o3C.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1724861074774556672/pu/pl/cx25wF0342FfQsge.m3u8?tag=12"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1724861074774556672"
+          ],
+          "media_source_tweet_id": [
+            "1724861090985586716"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2115266862040883296",
+        "created_at": "2026-10-28T02:18:14.000Z",
+        "display_text_range": [
+          0,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T03:18:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115266862040883296"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2430796532",
+              "start": 3,
+              "username": "WeedPorns"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/zxVErXICjn",
+              "end": 76,
+              "expanded_url": "https://x.com/WeedPorns/status/1724861090985586716/video/1",
+              "media_key": "7_1724861074774556672",
+              "start": 53,
+              "url": "https://t.co/zxVErXICjn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115266862040883296",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "7_1724861074774556672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2144
+        },
+        "referenced_tweets": [
+          {
+            "id": "1724861090985586716",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @WeedPorns: First time hitting the bong went well https://t.co/zxVErXICjn"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1724861074774556672"
+          ]
+        },
+        "author_id": "2430796532",
+        "conversation_id": "1724861090985586716",
+        "created_at": "2023-11-15T18:45:05.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2023-11-15T19:45:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1724861090985586716"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zxVErXICjn",
+              "end": 61,
+              "expanded_url": "https://x.com/WeedPorns/status/1724861090985586716/video/1",
+              "media_key": "7_1724861074774556672",
+              "start": 38,
+              "url": "https://t.co/zxVErXICjn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1724861090985586716",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "7_1724861074774556672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1526,
+          "impression_count": 3390485,
+          "like_count": 33491,
+          "quote_count": 493,
+          "reply_count": 310,
+          "retweet_count": 2144
+        },
+        "reply_settings": "everyone",
+        "text": "First time hitting the bong went well https://t.co/zxVErXICjn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2115266862040883296",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 531,
+          "following_count": 295,
+          "like_count": 12742,
+          "listed_count": 0,
+          "media_count": 916,
+          "tweet_count": 5971
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2036111723225378816/ohNWEl96_bigger.jpg",
+          "description": "Flowhub",
+          "url": "https://twitter.com/FlowhubCo",
+          "user_id": [
+            "2872754123"
+          ]
+        },
+        "created_at": "2014-04-06T17:48:34.000Z",
+        "description": "All the best original stoner content! Posting at 4:20pm EST every day 💨 Contact - Twitter.pb37@gmail.com ⬇️ FREE Weed ⬇️",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "weedporns.com",
+                "end": 23,
+                "expanded_url": "https://weedporns.com",
+                "start": 0,
+                "url": "https://t.co/LHu9J4r9Dn"
+              }
+            ]
+          }
+        },
+        "id": "2430796532",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115224562035982637",
+        "name": "Weed Porn",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2430796532/1594247980",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/452866877698502656/2dWtZCW1_normal.jpeg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1484913,
+          "following_count": 41,
+          "like_count": 12031,
+          "listed_count": 1731,
+          "media_count": 7759,
+          "tweet_count": 10617
+        },
+        "url": "https://t.co/LHu9J4r9Dn",
+        "username": "WeedPorns",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

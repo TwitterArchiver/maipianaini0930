@@ -1,0 +1,604 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2117691148277788672",
+        "13_2117691891386884096",
+        "13_2117692111680135168",
+        "3_2117692236368424960"
+      ],
+      "media_source_tweet_id": [
+        "2117692245591883930",
+        "2117692245591883930",
+        "2117692245591883930",
+        "2117692245591883930"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117697471044546928",
+    "created_at": "2026-11-03T19:16:36.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T20:16:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117697471044546928"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1677732423667445760",
+          "start": 3,
+          "username": "wuerbangbang"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/EpKu07e4h8",
+          "end": 47,
+          "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+          "media_key": "13_2117691148277788672",
+          "start": 24,
+          "url": "https://t.co/EpKu07e4h8"
+        },
+        {
+          "display_url": "pic.x.com/EpKu07e4h8",
+          "end": 47,
+          "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+          "media_key": "13_2117691891386884096",
+          "start": 24,
+          "url": "https://t.co/EpKu07e4h8"
+        },
+        {
+          "display_url": "pic.x.com/EpKu07e4h8",
+          "end": 47,
+          "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+          "media_key": "13_2117692111680135168",
+          "start": 24,
+          "url": "https://t.co/EpKu07e4h8"
+        },
+        {
+          "display_url": "pic.x.com/EpKu07e4h8",
+          "end": 47,
+          "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+          "media_key": "3_2117692236368424960",
+          "start": 24,
+          "url": "https://t.co/EpKu07e4h8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117697471044546928",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2117691148277788672"
+      },
+      {
+        "media_key": "13_2117691891386884096"
+      },
+      {
+        "media_key": "13_2117692111680135168"
+      },
+      {
+        "media_key": "3_2117692236368424960"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117692245591883930",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wuerbangbang: 转而去了… https://t.co/EpKu07e4h8"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 392938,
+        "height": 1080,
+        "media_key": "13_2117691148277788672",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117691148277788672/img/vBtsxWu3VnoNsCQ5.jpg",
+        "public_metrics": {
+          "view_count": 69
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117691148277788672/vid/avc1/480x270/2ECBw1D171gLDywV.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117691148277788672/vid/avc1/640x360/JyDppNv5VIWnkWmL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117691148277788672/pl/274ejAhAAGc99Bw8.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117691148277788672/vid/avc1/1280x720/poOyX2z12hRe96F3.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117691148277788672/vid/avc1/1920x1080/G3-7g1dpSFKdeVYF.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 292333,
+        "height": 1080,
+        "media_key": "13_2117691891386884096",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117691891386884096/img/LBgyR0EmFrii7And.jpg",
+        "public_metrics": {
+          "view_count": 3
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117691891386884096/vid/avc1/640x360/7kPcIYrxLhFiosKj.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117691891386884096/pl/u3-FrOGjuBVzYaT-.m3u8"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117691891386884096/vid/avc1/480x270/YBA5R1LqBb8h41Tj.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117691891386884096/vid/avc1/1920x1080/HHsp865jMEIpg3cv.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117691891386884096/vid/avc1/1280x720/UHmMWpGRQfZwNuhw.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 163639,
+        "height": 1080,
+        "media_key": "13_2117692111680135168",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117692111680135168/img/ncreAOUMnXCXJvV-.jpg",
+        "public_metrics": {
+          "view_count": 7
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117692111680135168/vid/avc1/640x360/Y5G1DpyoeKuWySJV.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117692111680135168/vid/avc1/1920x1080/_9wYg0QjLuydfWLF.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117692111680135168/vid/avc1/1280x720/NwOEPmvB_O_IvAj_.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117692111680135168/vid/avc1/480x270/dp3QZphysgLviBpp.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117692111680135168/pl/3zPUohi4ae3nWsSO.m3u8"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2117692236368424960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWON3nRXsAA_6UR.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117691148277788672",
+            "13_2117691891386884096",
+            "13_2117692111680135168",
+            "3_2117692236368424960"
+          ],
+          "media_source_tweet_id": [
+            "2117692245591883930",
+            "2117692245591883930",
+            "2117692245591883930",
+            "2117692245591883930"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117697471044546928",
+        "created_at": "2026-11-03T19:16:36.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T20:16:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117697471044546928"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1677732423667445760",
+              "start": 3,
+              "username": "wuerbangbang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/EpKu07e4h8",
+              "end": 47,
+              "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+              "media_key": "13_2117691148277788672",
+              "start": 24,
+              "url": "https://t.co/EpKu07e4h8"
+            },
+            {
+              "display_url": "pic.x.com/EpKu07e4h8",
+              "end": 47,
+              "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+              "media_key": "13_2117691891386884096",
+              "start": 24,
+              "url": "https://t.co/EpKu07e4h8"
+            },
+            {
+              "display_url": "pic.x.com/EpKu07e4h8",
+              "end": 47,
+              "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+              "media_key": "13_2117692111680135168",
+              "start": 24,
+              "url": "https://t.co/EpKu07e4h8"
+            },
+            {
+              "display_url": "pic.x.com/EpKu07e4h8",
+              "end": 47,
+              "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+              "media_key": "3_2117692236368424960",
+              "start": 24,
+              "url": "https://t.co/EpKu07e4h8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117697471044546928",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117691148277788672"
+          },
+          {
+            "media_key": "13_2117691891386884096"
+          },
+          {
+            "media_key": "13_2117692111680135168"
+          },
+          {
+            "media_key": "3_2117692236368424960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117692245591883930",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wuerbangbang: 转而去了… https://t.co/EpKu07e4h8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117691148277788672",
+            "13_2117691891386884096",
+            "13_2117692111680135168",
+            "3_2117692236368424960"
+          ]
+        },
+        "author_id": "1677732423667445760",
+        "conversation_id": "2117692245591883930",
+        "created_at": "2026-11-03T18:55:50.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T19:55:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117692245591883930"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EpKu07e4h8",
+              "end": 28,
+              "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+              "media_key": "13_2117691148277788672",
+              "start": 5,
+              "url": "https://t.co/EpKu07e4h8"
+            },
+            {
+              "display_url": "pic.x.com/EpKu07e4h8",
+              "end": 28,
+              "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+              "media_key": "13_2117691891386884096",
+              "start": 5,
+              "url": "https://t.co/EpKu07e4h8"
+            },
+            {
+              "display_url": "pic.x.com/EpKu07e4h8",
+              "end": 28,
+              "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+              "media_key": "13_2117692111680135168",
+              "start": 5,
+              "url": "https://t.co/EpKu07e4h8"
+            },
+            {
+              "display_url": "pic.x.com/EpKu07e4h8",
+              "end": 28,
+              "expanded_url": "https://x.com/wuerbangbang/status/2117692245591883930/video/1",
+              "media_key": "3_2117692236368424960",
+              "start": 5,
+              "url": "https://t.co/EpKu07e4h8"
+            },
+            {
+              "display_url": "x.com/wuerbangbang/s…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/wuerbangbang/status/2117685896862466227",
+              "start": 29,
+              "url": "https://t.co/nY8Ov1sXBE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117692245591883930",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2117691148277788672"
+          },
+          {
+            "media_key": "13_2117691891386884096"
+          },
+          {
+            "media_key": "13_2117692111680135168"
+          },
+          {
+            "media_key": "3_2117692236368424960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 275,
+                "start": 270,
+                "tag": "二棒看展"
+              }
+            ]
+          },
+          "text": "转而去了​秘密警察博物馆。这个博物馆非常震撼，是用霍查时期的地堡改造的，讲了霍查统治下的Sigurimi（相当于克格勃）的前世今生，很用心，信息量很大，我能给9分。里面有大量场景还原，如展示了伪装成隔壁邻居的秘密警察如何通过在墙上钻洞来窃听和拍照。展板上的原始材料也很有意思，例如霍查死的那年，秘密警察在许多小区甚至是监狱里实施大规模监听。40多年过去了，这些人嬉笑怒骂霍查的键政句子在墙上一条一条地列出来，有姓名，有编号，让人不寒而栗。很多警察用的设备和仪器都是中国生产的，还有原装的说明书。看来当时支援第三世界兄弟国家没少出力啊……\n\n#二棒看展"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 203,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117685896862466227",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "转而去了 https://t.co/EpKu07e4h8 https://t.co/nY8Ov1sXBE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n@konakona1o\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              },
+              {
+                "end": 24,
+                "start": 13,
+                "username": "konakona1o"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2117697471044546928",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117325895144996864/WXZJOmLQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 293,
+          "like_count": 12757,
+          "listed_count": 0,
+          "media_count": 917,
+          "tweet_count": 5974
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-08T17:32:43.000Z",
+        "description": "北大中文本硕，苗族，民俗学博士，国博前馆员。文史艺术、书画篆刻、三俗烂梗、旅游爱好者。对世界有旺盛的探索欲，想多认识有趣的人🤒PhDing of folklore, graduated from @PKU1898, Miao,  lover of history, heritage, art & tour🪭🐾🏺",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 98,
+                "username": "PKU1898"
+              }
+            ]
+          }
+        },
+        "id": "1677732423667445760",
+        "is_identity_verified": false,
+        "location": "跳回三界内，待在五行中。",
+        "most_recent_tweet_id": "2117692245591883930",
+        "name": "吴二棒",
+        "pinned_tweet_id": "2081742878100140191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1677732423667445760/1761447059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010919161988595713/rE9mkr0o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13851,
+          "following_count": 834,
+          "like_count": 30506,
+          "listed_count": 63,
+          "media_count": 3850,
+          "tweet_count": 13071
+        },
+        "url": "",
+        "username": "wuerbangbang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

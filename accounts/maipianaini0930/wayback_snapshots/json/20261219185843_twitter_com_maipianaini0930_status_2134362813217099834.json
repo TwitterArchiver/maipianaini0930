@@ -1,0 +1,625 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2134040837961187328"
+      ],
+      "media_source_tweet_id": [
+        "2134040960665616532"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for Christmas for all years.",
+          "id": "1250078501849280512",
+          "name": "Christmas"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "1853510897634873344",
+          "name": "Christmas 2024"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for Christmas for all years.",
+          "id": "1250078501849280512",
+          "name": "Christmas"
+        }
+      },
+      {
+        "domain": {
+          "description": "Holidays like Christmas or Halloween",
+          "id": "119",
+          "name": "Holiday"
+        },
+        "entity": {
+          "id": "1853510897634873344",
+          "name": "Christmas 2024"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Holidays",
+          "id": "847548225712119808",
+          "name": "Holidays"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "This entity includes all conversations for Christmas for all years.",
+          "id": "1250078501849280512",
+          "name": "Christmas"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291095284756357120",
+          "name": "Cultural events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1436053202835689485",
+          "name": "Events"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1853510897634873344",
+          "name": "Christmas 2024"
+        }
+      }
+    ],
+    "conversation_id": "2134362813217099834",
+    "created_at": "2026-12-19T18:58:43.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T19:58:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134362813217099834"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "19758072",
+          "start": 3,
+          "username": "dark_shark"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2vAfzWuhLU",
+          "end": 80,
+          "expanded_url": "https://x.com/dark_shark/status/2134040960665616532/video/1",
+          "media_key": "13_2134040837961187328",
+          "start": 57,
+          "url": "https://t.co/2vAfzWuhLU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134362813217099834",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2134040837961187328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 235
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134040960665616532",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dark_shark: Advice from Brian Eno for Christmas 2026 https://t.co/2vAfzWuhLU"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33366,
+        "height": 854,
+        "media_key": "13_2134040837961187328",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134040837961187328/img/vReOarh7fxYXsXKn.jpg",
+        "public_metrics": {
+          "view_count": 10947
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134040837961187328/vid/avc1/320x568/b718Dxz7Gp6oUxj4.mp4?tag=14"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2134040837961187328/vid/avc1/480x854/EYbtc5Q7rTDkKe5o.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2134040837961187328/pl/ER0kvQ31gFaZbrii.m3u8?tag=14&v=29a"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134040837961187328"
+          ],
+          "media_source_tweet_id": [
+            "2134040960665616532"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          }
+        ],
+        "conversation_id": "2134362813217099834",
+        "created_at": "2026-12-19T18:58:43.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T19:58:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134362813217099834"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "19758072",
+              "start": 3,
+              "username": "dark_shark"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2vAfzWuhLU",
+              "end": 80,
+              "expanded_url": "https://x.com/dark_shark/status/2134040960665616532/video/1",
+              "media_key": "13_2134040837961187328",
+              "start": 57,
+              "url": "https://t.co/2vAfzWuhLU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134362813217099834",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2134040837961187328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 235
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134040960665616532",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dark_shark: Advice from Brian Eno for Christmas 2026 https://t.co/2vAfzWuhLU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2134040837961187328"
+          ]
+        },
+        "author_id": "19758072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "Holidays like Christmas or Halloween",
+              "id": "119",
+              "name": "Holiday"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for Christmas for all years.",
+              "id": "1250078501849280512",
+              "name": "Christmas"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1853510897634873344",
+              "name": "Christmas 2024"
+            }
+          }
+        ],
+        "conversation_id": "2134040960665616532",
+        "created_at": "2026-12-18T21:39:48.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T22:39:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134040960665616532"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2vAfzWuhLU",
+              "end": 64,
+              "expanded_url": "https://x.com/dark_shark/status/2134040960665616532/video/1",
+              "media_key": "13_2134040837961187328",
+              "start": 41,
+              "url": "https://t.co/2vAfzWuhLU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134040960665616532",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2134040837961187328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 137,
+          "impression_count": 25450,
+          "like_count": 1017,
+          "quote_count": 23,
+          "reply_count": 47,
+          "retweet_count": 235
+        },
+        "reply_settings": "everyone",
+        "text": "Advice from Brian Eno for Christmas 2026 https://t.co/2vAfzWuhLU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2134362813217099834",
+        "name": "胡氏展堂",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797338970",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134346862757052416/84yHmr8A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 573,
+          "following_count": 270,
+          "like_count": 13109,
+          "listed_count": 0,
+          "media_count": 956,
+          "tweet_count": 6182
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-01-30T07:19:23.000Z",
+        "description": "Brian Eno news, updates + related articles from the archives of More Dark Than Shark",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "moredarkthanshark.org",
+                "end": 23,
+                "expanded_url": "https://www.moredarkthanshark.org",
+                "start": 0,
+                "url": "https://t.co/ZFAu7mUN5A"
+              }
+            ]
+          }
+        },
+        "id": "19758072",
+        "is_identity_verified": false,
+        "location": "Agharta",
+        "most_recent_tweet_id": "2134191922784895237",
+        "name": "Brian Eno News",
+        "pinned_tweet_id": "2134191922784895237",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/19758072/1540607590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/473645699049857024/DGBjsT2-_normal.jpeg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124553,
+          "following_count": 3,
+          "like_count": 378,
+          "listed_count": 1680,
+          "media_count": 34748,
+          "tweet_count": 42877
+        },
+        "url": "https://t.co/ZFAu7mUN5A",
+        "username": "dark_shark",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

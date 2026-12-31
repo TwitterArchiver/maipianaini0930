@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+          "id": "1557696802391859201",
+          "name": "Entertainment & Leisure Business"
+        }
+      }
+    ],
+    "conversation_id": "2135367505912766747",
+    "created_at": "2026-12-23T17:37:28.000Z",
+    "display_text_range": [
+      15,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-23T18:37:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2135791916558201309"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1681982674196463616",
+          "start": 0,
+          "username": "BardBurke5494"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2135791916558201309",
+    "in_reply_to_user_id": "1681982674196463616",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2135367505912766747",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BardBurke5494 甚是赞同 我觉得麻将和独立时代是最被低估的电影 被高估的是一一和牯岭街"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2135367505912766747",
+        "created_at": "2026-12-23T17:37:28.000Z",
+        "display_text_range": [
+          15,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-23T18:37:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2135791916558201309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1681982674196463616",
+              "start": 0,
+              "username": "BardBurke5494"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2135791916558201309",
+        "in_reply_to_user_id": "1681982674196463616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2135367505912766747",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BardBurke5494 甚是赞同 我觉得麻将和独立时代是最被低估的电影 被高估的是一一和牯岭街"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1681982674196463616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          }
+        ],
+        "conversation_id": "2135367505912766747",
+        "created_at": "2026-12-22T13:31:01.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-22T14:31:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2135367505912766747"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2135367505912766747",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 439,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "恐怖分子真是杨德昌最好的电影"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2135791916558201309",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797338970",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2134389592711372800/BhaW2uwB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 581,
+          "following_count": 273,
+          "like_count": 13193,
+          "listed_count": 0,
+          "media_count": 965,
+          "tweet_count": 6232
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-20T11:01:34.000Z",
+        "description": "我蛮夷也。\n黑夜属于死者与青年，他们从不早睡\n符号无非“，。、？！”",
+        "id": "1681982674196463616",
+        "is_identity_verified": false,
+        "location": "Vice City 鲁西北蛮邦 渤海东夷国",
+        "most_recent_tweet_id": "2135788793903133004",
+        "name": "MyTeyvat Christmas🎄",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1681982674196463616/1796053285",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113099016242159617/-1vBoRSp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 415,
+          "like_count": 7281,
+          "listed_count": 2,
+          "media_count": 9,
+          "tweet_count": 938
+        },
+        "url": "",
+        "username": "BardBurke5494",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

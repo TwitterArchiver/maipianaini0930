@@ -1,0 +1,384 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2124766500980760944",
+    "created_at": "2026-11-26T04:11:40.000Z",
+    "display_text_range": [
+      25,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T05:11:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125804656282808756"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "914161732691492866",
+          "start": 0,
+          "username": "huoling19731"
+        },
+        {
+          "end": 24,
+          "id": "1916906286362603520",
+          "start": 14,
+          "username": "6324llbtv"
+        },
+        {
+          "end": 38,
+          "id": "2115422470090158081",
+          "start": 25,
+          "username": "ZhongNi_Kong"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125804656282808756",
+    "in_reply_to_user_id": "914161732691492866",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124766500980760944",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@huoling19731 @6324llbtv @ZhongNi_Kong"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1079,
+        "media_key": "3_2124766493191950336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyv3jlb0AAn54K.jpg",
+        "width": 1167
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124766493179351040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyv3jibkAArrYu.jpg",
+        "width": 1412
+      },
+      {
+        "height": 1380,
+        "media_key": "3_2124766493162565632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyv3jebcAAZvKL.jpg",
+        "width": 793
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2124766500980760944",
+        "created_at": "2026-11-26T04:11:40.000Z",
+        "display_text_range": [
+          25,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T05:11:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125804656282808756"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "914161732691492866",
+              "start": 0,
+              "username": "huoling19731"
+            },
+            {
+              "end": 24,
+              "id": "1916906286362603520",
+              "start": 14,
+              "username": "6324llbtv"
+            },
+            {
+              "end": 38,
+              "id": "2115422470090158081",
+              "start": 25,
+              "username": "ZhongNi_Kong"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125804656282808756",
+        "in_reply_to_user_id": "914161732691492866",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124766500980760944",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@huoling19731 @6324llbtv @ZhongNi_Kong"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124766493191950336",
+            "3_2124766493179351040",
+            "3_2124766493162565632"
+          ]
+        },
+        "author_id": "914161732691492866",
+        "conversation_id": "2124766500980760944",
+        "created_at": "2026-11-23T07:26:24.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:26:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124766500980760944"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WuazgETY9L",
+              "end": 93,
+              "expanded_url": "https://x.com/huoling19731/status/2124766500980760944/photo/1",
+              "media_key": "3_2124766493191950336",
+              "start": 70,
+              "url": "https://t.co/WuazgETY9L"
+            },
+            {
+              "display_url": "pic.x.com/WuazgETY9L",
+              "end": 93,
+              "expanded_url": "https://x.com/huoling19731/status/2124766500980760944/photo/2",
+              "media_key": "3_2124766493179351040",
+              "start": 70,
+              "url": "https://t.co/WuazgETY9L"
+            },
+            {
+              "display_url": "pic.x.com/WuazgETY9L",
+              "end": 93,
+              "expanded_url": "https://x.com/huoling19731/status/2124766500980760944/photo/3",
+              "media_key": "3_2124766493162565632",
+              "start": 70,
+              "url": "https://t.co/WuazgETY9L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124766500980760944",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124766493191950336"
+          },
+          {
+            "media_key": "3_2124766493179351040"
+          },
+          {
+            "media_key": "3_2124766493162565632"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 527,
+          "impression_count": 84918,
+          "like_count": 1604,
+          "quote_count": 44,
+          "reply_count": 19,
+          "retweet_count": 368
+        },
+        "reply_settings": "everyone",
+        "text": "マジか……現代中国儒家倫理学の論争の一つは、セックスロボットは儒教における「婦道」を属するかどうか⋯\nこんなの『孔子研究』に発表するのかよ https://t.co/WuazgETY9L"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2125804656282808756",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120825267191242752/LZT0fA6u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 542,
+          "following_count": 277,
+          "like_count": 12928,
+          "listed_count": 0,
+          "media_count": 936,
+          "tweet_count": 6055
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-30T16:15:16.000Z",
+        "description": "荆楚人士、仰屈子遺風、“不得中行而與之，必也狂狷乎”，性狂狷，崇古風，好遊燕，廃書嬉戲，溺於黄老泰西之学。愿承曾点之志，暮春三月，與数友帰，咏怀楽道，風乎舞雩，熙熙然游当今之世/東アジア仏教研究/東アジア近世思想/宋明理学/京都大学(博士課程)",
+        "id": "914161732691492866",
+        "is_identity_verified": false,
+        "location": "京洛鴨川沿い",
+        "most_recent_tweet_id": "2125780897622536457",
+        "name": "鶖鷺子",
+        "pinned_tweet_id": "1946967865233670609",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/914161732691492866/1749717197",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040765194637590529/RPLUSWCI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2614,
+          "following_count": 1398,
+          "like_count": 17461,
+          "listed_count": 31,
+          "media_count": 1118,
+          "tweet_count": 5879
+        },
+        "url": "",
+        "username": "huoling19731",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-28T17:24:15.000Z",
+        "description": "哲学系/永恒之物@hh1364915645639",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 24,
+                "start": 8,
+                "username": "hh1364915645639"
+              }
+            ]
+          }
+        },
+        "id": "1916906286362603520",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125409322851311795",
+        "name": "唉",
+        "pinned_tweet_id": "1988899293726462438",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1916906286362603520/1770341409",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024467730427158528/Y-UwhGOF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 105,
+          "following_count": 140,
+          "like_count": 1358,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 1044
+        },
+        "url": "",
+        "username": "6324llbtv",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-28T12:40:19.000Z",
+        "description": "春秋鲁国陬邑人，儒家学派创始人。余独好古文，不议政教，不谈国事，伏望见谅。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "4399.com",
+                "end": 23,
+                "expanded_url": "http://www.4399.com",
+                "start": 0,
+                "url": "https://t.co/hGhdsgLTPC"
+              }
+            ]
+          }
+        },
+        "id": "2115422470090158081",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125536863104671901",
+        "name": "孔丘",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122295033026191360/_UG06FWg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 19,
+          "following_count": 11,
+          "like_count": 56,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 290
+        },
+        "url": "https://t.co/hGhdsgLTPC",
+        "username": "ZhongNi_Kong",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

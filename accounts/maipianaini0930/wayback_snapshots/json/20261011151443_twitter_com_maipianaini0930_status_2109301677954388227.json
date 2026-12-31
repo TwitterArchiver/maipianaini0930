@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109159402507014144",
+        "3_2109159402502811648",
+        "3_2109159402557308928"
+      ],
+      "media_source_tweet_id": [
+        "2109159456563208689",
+        "2109159456563208689",
+        "2109159456563208689"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2109301677954388227",
+    "created_at": "2026-10-11T15:14:43.000Z",
+    "display_text_range": [
+      0,
+      122
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T16:14:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109301677954388227"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "8328862",
+          "start": 3,
+          "username": "japonistan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JzWXepIsEN",
+          "end": 122,
+          "expanded_url": "https://x.com/japonistan/status/2109159456563208689/photo/1",
+          "media_key": "3_2109159402507014144",
+          "start": 99,
+          "url": "https://t.co/JzWXepIsEN"
+        },
+        {
+          "display_url": "pic.x.com/JzWXepIsEN",
+          "end": 122,
+          "expanded_url": "https://x.com/japonistan/status/2109159456563208689/photo/1",
+          "media_key": "3_2109159402502811648",
+          "start": 99,
+          "url": "https://t.co/JzWXepIsEN"
+        },
+        {
+          "display_url": "pic.x.com/JzWXepIsEN",
+          "end": 122,
+          "expanded_url": "https://x.com/japonistan/status/2109159456563208689/photo/1",
+          "media_key": "3_2109159402557308928",
+          "start": 99,
+          "url": "https://t.co/JzWXepIsEN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109301677954388227",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109159402507014144"
+      },
+      {
+        "media_key": "3_2109159402502811648"
+      },
+      {
+        "media_key": "3_2109159402557308928"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 547
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109159456563208689",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @japonistan: 渋谷を歩いてたら軽トラをステージに突如ゲリラライブ始めたバンドが。\n\n数曲演ったあと「警察来る前に撤収しまーす」って言って帰っていった。\n\nなんか、カッコ良かった。 https://t.co/JzWXepIsEN"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2109159402507014144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUU9TUEbEAAMDQp.jpg",
+        "width": 2730
+      },
+      {
+        "height": 2730,
+        "media_key": "3_2109159402502811648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUU9TUDa8AAMMh3.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2109159402557308928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUU9TUQagAANEbu.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109159402507014144",
+            "3_2109159402502811648",
+            "3_2109159402557308928"
+          ],
+          "media_source_tweet_id": [
+            "2109159456563208689",
+            "2109159456563208689",
+            "2109159456563208689"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2109301677954388227",
+        "created_at": "2026-10-11T15:14:43.000Z",
+        "display_text_range": [
+          0,
+          122
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:14:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109301677954388227"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "8328862",
+              "start": 3,
+              "username": "japonistan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JzWXepIsEN",
+              "end": 122,
+              "expanded_url": "https://x.com/japonistan/status/2109159456563208689/photo/1",
+              "media_key": "3_2109159402507014144",
+              "start": 99,
+              "url": "https://t.co/JzWXepIsEN"
+            },
+            {
+              "display_url": "pic.x.com/JzWXepIsEN",
+              "end": 122,
+              "expanded_url": "https://x.com/japonistan/status/2109159456563208689/photo/1",
+              "media_key": "3_2109159402502811648",
+              "start": 99,
+              "url": "https://t.co/JzWXepIsEN"
+            },
+            {
+              "display_url": "pic.x.com/JzWXepIsEN",
+              "end": 122,
+              "expanded_url": "https://x.com/japonistan/status/2109159456563208689/photo/1",
+              "media_key": "3_2109159402557308928",
+              "start": 99,
+              "url": "https://t.co/JzWXepIsEN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109301677954388227",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109159402507014144"
+          },
+          {
+            "media_key": "3_2109159402502811648"
+          },
+          {
+            "media_key": "3_2109159402557308928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 547
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109159456563208689",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @japonistan: 渋谷を歩いてたら軽トラをステージに突如ゲリラライブ始めたバンドが。\n\n数曲演ったあと「警察来る前に撤収しまーす」って言って帰っていった。\n\nなんか、カッコ良かった。 https://t.co/JzWXepIsEN"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109159402507014144",
+            "3_2109159402502811648",
+            "3_2109159402557308928"
+          ]
+        },
+        "author_id": "8328862",
+        "conversation_id": "2109159456563208689",
+        "created_at": "2026-10-11T05:49:35.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:49:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109159456563208689"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JzWXepIsEN",
+              "end": 106,
+              "expanded_url": "https://x.com/japonistan/status/2109159456563208689/photo/1",
+              "media_key": "3_2109159402507014144",
+              "start": 83,
+              "url": "https://t.co/JzWXepIsEN"
+            },
+            {
+              "display_url": "pic.x.com/JzWXepIsEN",
+              "end": 106,
+              "expanded_url": "https://x.com/japonistan/status/2109159456563208689/photo/1",
+              "media_key": "3_2109159402502811648",
+              "start": 83,
+              "url": "https://t.co/JzWXepIsEN"
+            },
+            {
+              "display_url": "pic.x.com/JzWXepIsEN",
+              "end": 106,
+              "expanded_url": "https://x.com/japonistan/status/2109159456563208689/photo/1",
+              "media_key": "3_2109159402557308928",
+              "start": 83,
+              "url": "https://t.co/JzWXepIsEN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109159456563208689",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109159402507014144"
+          },
+          {
+            "media_key": "3_2109159402502811648"
+          },
+          {
+            "media_key": "3_2109159402557308928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1790,
+          "impression_count": 2450062,
+          "like_count": 14452,
+          "quote_count": 152,
+          "reply_count": 64,
+          "retweet_count": 547
+        },
+        "reply_settings": "everyone",
+        "text": "渋谷を歩いてたら軽トラをステージに突如ゲリラライブ始めたバンドが。\n\n数曲演ったあと「警察来る前に撤収しまーす」って言って帰っていった。\n\nなんか、カッコ良かった。 https://t.co/JzWXepIsEN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2109301677954388227",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2097853711204974679",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1790150281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522,
+          "following_count": 299,
+          "like_count": 12550,
+          "listed_count": 0,
+          "media_count": 896,
+          "tweet_count": 5831
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2007-08-21T12:37:44.000Z",
+        "description": "色んな生き物を観察してます。 写真を転載する場合は一声お願いします。\n基本、歓迎ですが悪用しそうな時は断ります。\n\n被写体になって頂けた方はそのまま使って頂いて結構です！",
+        "id": "8328862",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109288829412848127",
+        "name": "ジャポニスタン",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/8328862/1769392006",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054196161591025664/I153iEFW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10947,
+          "following_count": 3226,
+          "like_count": 81809,
+          "listed_count": 372,
+          "media_count": 13747,
+          "tweet_count": 115482
+        },
+        "url": "",
+        "username": "japonistan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

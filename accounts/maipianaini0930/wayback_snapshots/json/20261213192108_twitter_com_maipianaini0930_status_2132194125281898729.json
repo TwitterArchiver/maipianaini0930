@@ -1,0 +1,353 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132194115404398592",
+        "3_2132194115400138752"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2131938081989140941",
+    "created_at": "2026-12-13T19:21:08.000Z",
+    "display_text_range": [
+      7,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T20:21:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132194125281898729"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1401521469675483141",
+          "start": 0,
+          "username": "z4rana"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vKkDjHavSu",
+          "end": 31,
+          "expanded_url": "https://x.com/maipianaini0930/status/2132194125281898729/photo/1",
+          "media_key": "3_2132194115404398592",
+          "start": 8,
+          "url": "https://t.co/vKkDjHavSu"
+        },
+        {
+          "display_url": "pic.x.com/vKkDjHavSu",
+          "end": 31,
+          "expanded_url": "https://x.com/maipianaini0930/status/2132194125281898729/photo/2",
+          "media_key": "3_2132194115400138752",
+          "start": 8,
+          "url": "https://t.co/vKkDjHavSu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132194125281898729",
+    "in_reply_to_user_id": "1401521469675483141",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2132194115404398592"
+      },
+      {
+        "media_key": "3_2132194115400138752"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131938081989140941",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@z4rana https://t.co/vKkDjHavSu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3264,
+        "media_key": "3_2132194115404398592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZcTQEjbgAALU6J.jpg",
+        "width": 2448
+      },
+      {
+        "height": 2448,
+        "media_key": "3_2132194115400138752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZcTQEiagAApt1w.jpg",
+        "width": 3264
+      },
+      {
+        "height": 683,
+        "media_key": "3_2131938078079991808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZYqYvMWQAAdS_u.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132194115404398592",
+            "3_2132194115400138752"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131938081989140941",
+        "created_at": "2026-12-13T19:21:08.000Z",
+        "display_text_range": [
+          7,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T20:21:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132194125281898729"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1401521469675483141",
+              "start": 0,
+              "username": "z4rana"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vKkDjHavSu",
+              "end": 31,
+              "expanded_url": "https://x.com/maipianaini0930/status/2132194125281898729/photo/1",
+              "media_key": "3_2132194115404398592",
+              "start": 8,
+              "url": "https://t.co/vKkDjHavSu"
+            },
+            {
+              "display_url": "pic.x.com/vKkDjHavSu",
+              "end": 31,
+              "expanded_url": "https://x.com/maipianaini0930/status/2132194125281898729/photo/2",
+              "media_key": "3_2132194115400138752",
+              "start": 8,
+              "url": "https://t.co/vKkDjHavSu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132194125281898729",
+        "in_reply_to_user_id": "1401521469675483141",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2132194115404398592"
+          },
+          {
+            "media_key": "3_2132194115400138752"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131938081989140941",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@z4rana https://t.co/vKkDjHavSu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131938078079991808"
+          ]
+        },
+        "author_id": "1401521469675483141",
+        "conversation_id": "2131938081989140941",
+        "created_at": "2026-12-13T02:23:42.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T03:23:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131938081989140941"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/0F4Bo85W5n",
+              "end": 49,
+              "expanded_url": "https://x.com/z4rana/status/2131938081989140941/photo/1",
+              "media_key": "3_2131938078079991808",
+              "start": 26,
+              "url": "https://t.co/0F4Bo85W5n"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131938081989140941",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2131938078079991808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 46,
+          "impression_count": 58532,
+          "like_count": 7625,
+          "quote_count": 10,
+          "reply_count": 12,
+          "retweet_count": 1385
+        },
+        "reply_settings": "everyone",
+        "text": "JOYEUSE SAINT ACAB \n13/12 https://t.co/0F4Bo85W5n"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2132194125281898729",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797189262",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550,
+          "following_count": 269,
+          "like_count": 12983,
+          "listed_count": 0,
+          "media_count": 942,
+          "tweet_count": 6100
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-06T12:49:04.000Z",
+        "description": "161 1312 𐄢 𐄤 𐄢 𐄣\nnique les fachos, les politiques et la bac",
+        "id": "1401521469675483141",
+        "is_identity_verified": false,
+        "location": "lyon, 21",
+        "most_recent_tweet_id": "2132180431864762701",
+        "name": "✧˖°.⊹࣪˖^._.^ฅ⊹࣪˖°.✧",
+        "pinned_tweet_id": "2130678512734421355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1401521469675483141/1795903393",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126798730418425856/Z_KEixbl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 130,
+          "following_count": 59,
+          "like_count": 3652,
+          "listed_count": 3,
+          "media_count": 24,
+          "tweet_count": 241
+        },
+        "url": "",
+        "username": "z4rana",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

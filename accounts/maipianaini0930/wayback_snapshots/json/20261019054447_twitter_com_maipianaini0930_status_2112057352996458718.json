@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111454529069752320"
+      ],
+      "media_source_tweet_id": [
+        "2111454545461252526"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2112057352996458718",
+    "created_at": "2026-10-19T05:44:47.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T06:44:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112057352996458718"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 23,
+          "start": 17,
+          "tag": "Paris"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "129512737",
+          "start": 3,
+          "username": "LouisPisano"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/YOS7RZ2BXy",
+          "end": 47,
+          "expanded_url": "https://x.com/LouisPisano/status/2111454545461252526/photo/1",
+          "media_key": "3_2111454529069752320",
+          "start": 24,
+          "url": "https://t.co/YOS7RZ2BXy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112057352996458718",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2111454529069752320"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 29971
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111454545461252526",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LouisPisano: #Paris https://t.co/YOS7RZ2BXy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111454529069752320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1ktQyXoAAkm0f.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111454529069752320"
+          ],
+          "media_source_tweet_id": [
+            "2111454545461252526"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2112057352996458718",
+        "created_at": "2026-10-19T05:44:47.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T06:44:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112057352996458718"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 17,
+              "tag": "Paris"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "129512737",
+              "start": 3,
+              "username": "LouisPisano"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YOS7RZ2BXy",
+              "end": 47,
+              "expanded_url": "https://x.com/LouisPisano/status/2111454545461252526/photo/1",
+              "media_key": "3_2111454529069752320",
+              "start": 24,
+              "url": "https://t.co/YOS7RZ2BXy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112057352996458718",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2111454529069752320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 29971
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111454545461252526",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LouisPisano: #Paris https://t.co/YOS7RZ2BXy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111454529069752320"
+          ]
+        },
+        "author_id": "129512737",
+        "conversation_id": "2111454545461252526",
+        "created_at": "2026-10-17T13:49:27.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:49:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111454545461252526"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "Paris"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/YOS7RZ2BXy",
+              "end": 30,
+              "expanded_url": "https://x.com/LouisPisano/status/2111454545461252526/photo/1",
+              "media_key": "3_2111454529069752320",
+              "start": 7,
+              "url": "https://t.co/YOS7RZ2BXy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111454545461252526",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2111454529069752320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9585,
+          "impression_count": 2943090,
+          "like_count": 185746,
+          "quote_count": 1744,
+          "reply_count": 473,
+          "retweet_count": 29971
+        },
+        "reply_settings": "everyone",
+        "text": "#Paris https://t.co/YOS7RZ2BXy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2112057352996458718",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1790150281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 527,
+          "following_count": 295,
+          "like_count": 12623,
+          "listed_count": 0,
+          "media_count": 904,
+          "tweet_count": 5893
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-04-04T14:54:32.000Z",
+        "description": "American journalist in Paris. Columnist: Everything is Political. Words in Harpers Bazaar, Technikart, Nylon.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "technikart.com/louis-pisano-v…",
+                "end": 23,
+                "expanded_url": "https://www.technikart.com/louis-pisano-vogue-definitivement/",
+                "start": 0,
+                "url": "https://t.co/POY1zWGZWS"
+              }
+            ]
+          }
+        },
+        "id": "129512737",
+        "is_identity_verified": false,
+        "location": "Paris, France",
+        "most_recent_tweet_id": "2111924063631261702",
+        "name": "Louis Pisano",
+        "pinned_tweet_id": "1945811683718430765",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/129512737/1691150490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079967317128105984/y-t_9rHy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 58660,
+          "following_count": 1558,
+          "like_count": 7786,
+          "listed_count": 240,
+          "media_count": 7871,
+          "tweet_count": 60411
+        },
+        "url": "https://t.co/POY1zWGZWS",
+        "username": "LouisPisano",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

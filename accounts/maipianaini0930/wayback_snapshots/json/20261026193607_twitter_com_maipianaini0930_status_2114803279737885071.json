@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2114803279737885071",
+    "created_at": "2026-10-26T19:36:07.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T20:36:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114803279737885071"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1504809714512764937",
+          "start": 3,
+          "username": "pasadomer1diano"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114803279737885071",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114590628709625920",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @pasadomer1diano: El único espacio con sentido es el presente continuo de la resistencia, donde la libertad no es un fin lejano a alcanz…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 721,
+        "media_key": "3_2114590516725608448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HViI3xLW8AArJC3.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2114803279737885071",
+        "created_at": "2026-10-26T19:36:07.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T20:36:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114803279737885071"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1504809714512764937",
+              "start": 3,
+              "username": "pasadomer1diano"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114803279737885071",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114590628709625920",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @pasadomer1diano: El único espacio con sentido es el presente continuo de la resistencia, donde la libertad no es un fin lejano a alcanz…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114590516725608448"
+          ]
+        },
+        "author_id": "1504809714512764937",
+        "conversation_id": "2114590628709625920",
+        "created_at": "2026-10-26T05:31:07.000Z",
+        "display_text_range": [
+          0,
+          203
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T06:31:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114590628709625920"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1OgzBl04bn",
+              "end": 227,
+              "expanded_url": "https://x.com/pasadomer1diano/status/2114590628709625920/photo/1",
+              "media_key": "3_2114590516725608448",
+              "start": 204,
+              "url": "https://t.co/1OgzBl04bn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114590628709625920",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2114590516725608448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 349,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "El único espacio con sentido es el presente continuo de la resistencia, donde la libertad no es un fin lejano a alcanzar, sino una práctica inmediata que se ejerce destruyendo la autoridad que nos rodea. https://t.co/1OgzBl04bn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2114803279737885071",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 295,
+          "like_count": 12712,
+          "listed_count": 0,
+          "media_count": 913,
+          "tweet_count": 5956
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-18T13:19:37.000Z",
+        "description": "",
+        "id": "1504809714512764937",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114687641849381011",
+        "name": "𝕱𝖊𝖗 🏴‍☠️",
+        "pinned_tweet_id": "1932070477180150062",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1504809714512764937/1648946116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109693064243499008/rCLdxNZ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2256,
+          "following_count": 844,
+          "like_count": 32287,
+          "listed_count": 5,
+          "media_count": 840,
+          "tweet_count": 15321
+        },
+        "url": "",
+        "username": "pasadomer1diano",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

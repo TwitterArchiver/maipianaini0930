@@ -1,0 +1,557 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2127044242212290840",
+    "created_at": "2026-11-29T14:17:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T15:17:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127044242212290840"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1668320650157764609",
+          "start": 3,
+          "username": "xmuse_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127044242212290840",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1729
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126730994577195052",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xmuse_: In the 1600s, Charles Le Brun drew human faces next to animal faces to show they matched.\n\nHe argued that your face reveals whe…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1538,
+        "media_key": "3_2126728074116890624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOn6l-WgAAAMYA.jpg",
+        "width": 1154
+      },
+      {
+        "height": 1506,
+        "media_key": "3_2126728141410324480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOn-gqW0AAtQD7.jpg",
+        "width": 1130
+      },
+      {
+        "height": 1610,
+        "media_key": "3_2126728201267212288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoB_pWcAADti2.jpg",
+        "width": 1208
+      },
+      {
+        "height": 1533,
+        "media_key": "3_2126728248067342336",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoEt_XwAAMun1.jpg",
+        "width": 1150
+      },
+      {
+        "height": 1645,
+        "media_key": "3_2126728297786576896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoHnNXEAAsaCm.jpg",
+        "width": 1234
+      },
+      {
+        "height": 1578,
+        "media_key": "3_2126728352526389248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoKzIWUAAuJ88.jpg",
+        "width": 1183
+      },
+      {
+        "height": 1150,
+        "media_key": "3_2126728416284078080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOgpXcAA-tUq.jpg",
+        "width": 863
+      },
+      {
+        "height": 1593,
+        "media_key": "3_2126728416321839104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOgyXoAAmCcf.jpg",
+        "width": 1195
+      },
+      {
+        "height": 3545,
+        "media_key": "3_2126728416288227328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOgqWwAA8rmd.jpg",
+        "width": 2659
+      },
+      {
+        "height": 1634,
+        "media_key": "3_2126728416321748993",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOgyWQAEpTr7.jpg",
+        "width": 1226
+      },
+      {
+        "height": 1618,
+        "media_key": "3_2126728416296673280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOgsXoAAityd.jpg",
+        "width": 1214
+      },
+      {
+        "height": 1645,
+        "media_key": "3_2126728416309231616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOgvXQAA5Bvu.jpg",
+        "width": 1234
+      },
+      {
+        "height": 1800,
+        "media_key": "3_2126728416288272384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOgqXcAAzDOO.jpg",
+        "width": 1350
+      },
+      {
+        "height": 1670,
+        "media_key": "3_2126728417382912000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOkvWUAApJX9.jpg",
+        "width": 1252
+      },
+      {
+        "height": 1650,
+        "media_key": "3_2126728417357791232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOkpXAAAKXzO.jpg",
+        "width": 1238
+      },
+      {
+        "height": 988,
+        "media_key": "3_2126728417538191361",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYOoOlUXsAEevEN.jpg",
+        "width": 741
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2127044242212290840",
+        "created_at": "2026-11-29T14:17:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T15:17:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127044242212290840"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1668320650157764609",
+              "start": 3,
+              "username": "xmuse_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127044242212290840",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1729
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126730994577195052",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xmuse_: In the 1600s, Charles Le Brun drew human faces next to animal faces to show they matched.\n\nHe argued that your face reveals whe…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126728074116890624",
+            "3_2126728141410324480",
+            "3_2126728201267212288",
+            "3_2126728248067342336",
+            "3_2126728297786576896",
+            "3_2126728352526389248",
+            "3_2126728416284078080",
+            "3_2126728416321839104",
+            "3_2126728416288227328",
+            "3_2126728416321748993",
+            "3_2126728416296673280",
+            "3_2126728416309231616",
+            "3_2126728416288272384",
+            "3_2126728417382912000",
+            "3_2126728417357791232",
+            "3_2126728417538191361"
+          ]
+        },
+        "author_id": "1668320650157764609",
+        "conversation_id": "2126730994577195052",
+        "created_at": "2026-11-28T17:32:36.000Z",
+        "display_text_range": [
+          0,
+          173
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T18:32:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126730994577195052"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/1",
+              "media_key": "3_2126728074116890624",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/2",
+              "media_key": "3_2126728141410324480",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/3",
+              "media_key": "3_2126728201267212288",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/4",
+              "media_key": "3_2126728248067342336",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/5",
+              "media_key": "3_2126728297786576896",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/6",
+              "media_key": "3_2126728352526389248",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/7",
+              "media_key": "3_2126728416284078080",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/8",
+              "media_key": "3_2126728416321839104",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/9",
+              "media_key": "3_2126728416288227328",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/10",
+              "media_key": "3_2126728416321748993",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/11",
+              "media_key": "3_2126728416296673280",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/12",
+              "media_key": "3_2126728416309231616",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/13",
+              "media_key": "3_2126728416288272384",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/14",
+              "media_key": "3_2126728417382912000",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/15",
+              "media_key": "3_2126728417357791232",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            },
+            {
+              "display_url": "pic.x.com/byM0HNdkRq",
+              "end": 197,
+              "expanded_url": "https://x.com/xmuse_/status/2126730994577195052/photo/16",
+              "media_key": "3_2126728417538191361",
+              "start": 174,
+              "url": "https://t.co/byM0HNdkRq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126730994577195052",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2126728074116890624"
+          },
+          {
+            "media_key": "3_2126728141410324480"
+          },
+          {
+            "media_key": "3_2126728201267212288"
+          },
+          {
+            "media_key": "3_2126728248067342336"
+          },
+          {
+            "media_key": "3_2126728297786576896"
+          },
+          {
+            "media_key": "3_2126728352526389248"
+          },
+          {
+            "media_key": "3_2126728416284078080"
+          },
+          {
+            "media_key": "3_2126728416321839104"
+          },
+          {
+            "media_key": "3_2126728416288227328"
+          },
+          {
+            "media_key": "3_2126728416321748993"
+          },
+          {
+            "media_key": "3_2126728416296673280"
+          },
+          {
+            "media_key": "3_2126728416309231616"
+          },
+          {
+            "media_key": "3_2126728416288272384"
+          },
+          {
+            "media_key": "3_2126728417382912000"
+          },
+          {
+            "media_key": "3_2126728417357791232"
+          },
+          {
+            "media_key": "3_2126728417538191361"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9318,
+          "impression_count": 2670033,
+          "like_count": 23146,
+          "quote_count": 381,
+          "reply_count": 297,
+          "retweet_count": 1729
+        },
+        "reply_settings": "everyone",
+        "text": "In the 1600s, Charles Le Brun drew human faces next to animal faces to show they matched.\n\nHe argued that your face reveals whether you’re secretly a lion, a fox, or an ass. https://t.co/byM0HNdkRq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2127044242212290840",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 541,
+          "following_count": 277,
+          "like_count": 12945,
+          "listed_count": 0,
+          "media_count": 937,
+          "tweet_count": 6066
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-12T18:14:21.000Z",
+        "description": "Musing on art, culture, heritage and everyday life. Beauty in everything.\n\nDM for partnerships",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/xmuse",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/xmuse",
+                "start": 0,
+                "url": "https://t.co/QuDxcNywbq"
+              }
+            ]
+          }
+        },
+        "id": "1668320650157764609",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2127029835725762882",
+        "name": "Muse",
+        "pinned_tweet_id": "2126630554908885266",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1668320650157764609/1795866495",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999396531078660096/L2J81are_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 221239,
+          "following_count": 201,
+          "like_count": 167129,
+          "listed_count": 747,
+          "media_count": 6007,
+          "tweet_count": 16117
+        },
+        "url": "https://t.co/QuDxcNywbq",
+        "username": "xmuse_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

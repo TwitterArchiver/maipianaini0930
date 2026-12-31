@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2133478082858320025",
+    "created_at": "2026-12-17T08:23:07.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-17T09:23:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133478082858320025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "3404248085",
+          "start": 3,
+          "username": "eric_lecuyer_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133478082858320025",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 21678
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132067345837277304",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @eric_lecuyer_: J'ai reçu ma facture d'électricité.\nJe pense qu'ils me facturent aussi la lumière de l'espoir, la lumière divine, la lum…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2133478082858320025",
+        "created_at": "2026-12-17T08:23:07.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-17T09:23:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133478082858320025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "3404248085",
+              "start": 3,
+              "username": "eric_lecuyer_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133478082858320025",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 21678
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132067345837277304",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @eric_lecuyer_: J'ai reçu ma facture d'électricité.\nJe pense qu'ils me facturent aussi la lumière de l'espoir, la lumière divine, la lum…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3404248085",
+        "conversation_id": "2132067345837277304",
+        "created_at": "2026-12-13T10:57:21.000Z",
+        "display_text_range": [
+          0,
+          168
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T11:57:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132067345837277304"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132067345837277304",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9447,
+          "impression_count": 3485913,
+          "like_count": 163293,
+          "quote_count": 1139,
+          "reply_count": 709,
+          "retweet_count": 21678
+        },
+        "reply_settings": "everyone",
+        "text": "J'ai reçu ma facture d'électricité.\nJe pense qu'ils me facturent aussi la lumière de l'espoir, la lumière divine, la lumière perpétuelle et la lumière au bout du tunnel"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2133478082858320025",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797338970",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 551,
+          "following_count": 269,
+          "like_count": 13007,
+          "listed_count": 0,
+          "media_count": 948,
+          "tweet_count": 6141
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-08-05T14:31:01.000Z",
+        "description": "Mon projet solidaire 👇",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "unartisteunecause.fr",
+                "end": 23,
+                "expanded_url": "http://unartisteunecause.fr",
+                "start": 0,
+                "url": "https://t.co/121XY2Khsy"
+              }
+            ]
+          }
+        },
+        "id": "3404248085",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133454153947009296",
+        "name": "Eric Lécuyer",
+        "pinned_tweet_id": "1699776480266350611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3404248085/1794556011",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128768202536607744/xwhPwuKB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13937,
+          "following_count": 0,
+          "like_count": 7,
+          "listed_count": 24,
+          "media_count": 29,
+          "tweet_count": 54
+        },
+        "url": "https://t.co/121XY2Khsy",
+        "username": "eric_lecuyer_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

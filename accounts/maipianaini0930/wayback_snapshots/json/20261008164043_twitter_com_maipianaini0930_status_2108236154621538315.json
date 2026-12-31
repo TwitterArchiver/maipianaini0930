@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+          "id": "159",
+          "name": "States"
+        },
+        "entity": {
+          "description": "Nebraska",
+          "id": "1004449860026753024",
+          "name": "Nebraska"
+        }
+      }
+    ],
+    "conversation_id": "2108236154621538315",
+    "created_at": "2026-10-08T16:40:43.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T17:40:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108236154621538315"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1464160197828657153",
+          "start": 3,
+          "username": "Dr_TheHistories"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108236154621538315",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 237
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108110269893300427",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Dr_TheHistories: ‘World’s Largest Time Capsule’ opened after 50 years... \n\nIn 1977, a Boy Scout troop in Seward, Nebraska, created one…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1429,
+        "media_key": "3_2108110259072143360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUGDHINaEAAb1M1.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Nebraska",
+              "id": "1004449860026753024",
+              "name": "Nebraska"
+            }
+          }
+        ],
+        "conversation_id": "2108236154621538315",
+        "created_at": "2026-10-08T16:40:43.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T17:40:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108236154621538315"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1464160197828657153",
+              "start": 3,
+              "username": "Dr_TheHistories"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108236154621538315",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 237
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108110269893300427",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Dr_TheHistories: ‘World’s Largest Time Capsule’ opened after 50 years... \n\nIn 1977, a Boy Scout troop in Seward, Nebraska, created one…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108110259072143360"
+          ]
+        },
+        "author_id": "1464160197828657153",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026287956",
+              "name": "Chevrolet"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026287956",
+              "name": "Chevrolet"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026287956",
+              "name": "Chevrolet"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196845866138533888",
+              "name": "Automobile Brands"
+            }
+          },
+          {
+            "domain": {
+              "description": "States, provinces, or prefectures, like California or Fukushima Prefecture",
+              "id": "159",
+              "name": "States"
+            },
+            "entity": {
+              "description": "Nebraska",
+              "id": "1004449860026753024",
+              "name": "Nebraska"
+            }
+          }
+        ],
+        "conversation_id": "2108110269893300427",
+        "created_at": "2026-10-08T08:20:29.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:20:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108110269893300427"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1UQyfYwarn",
+              "end": 299,
+              "expanded_url": "https://x.com/Dr_TheHistories/status/2108110269893300427/photo/1",
+              "media_key": "3_2108110259072143360",
+              "start": 276,
+              "url": "https://t.co/1UQyfYwarn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108110269893300427",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2108110259072143360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 908,
+                "start": 893,
+                "tag": "drthehistories"
+              }
+            ]
+          },
+          "text": "‘World’s Largest Time Capsule’ opened after 50 years... \n\nIn 1977, a Boy Scout troop in Seward, Nebraska, created one of the most unusual time capsules of the era. Instead of burying letters or small artifacts, they entombed a brand-new 1977 Chevrolet Vega, along with period items such as soda bottles, newspapers, and a small motorcycle. The project, organized by Troop 256, reflected both the optimism of the late 1970s and the fascination with preserving contemporary culture for future generations.\n\nThe car itself, priced at just over $3,000 according to the original dealer sticker, was sealed in a concrete vault, wrapped in protective plastic, and surrounded by memorabilia meant to capture the spirit of the time. The walls were decorated with Scout troop names and painted murals, giving the capsule the feel of both a monument and a playful experiment in historical preservation.\n\n#drthehistories"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 275,
+          "impression_count": 200382,
+          "like_count": 2137,
+          "quote_count": 17,
+          "reply_count": 94,
+          "retweet_count": 237
+        },
+        "reply_settings": "everyone",
+        "text": "‘World’s Largest Time Capsule’ opened after 50 years... \n\nIn 1977, a Boy Scout troop in Seward, Nebraska, created one of the most unusual time capsules of the era. Instead of burying letters or small artifacts, they entombed a brand-new 1977 Chevrolet Vega, along with period https://t.co/1UQyfYwarn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2108236154621538315",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2097853711204974679",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1790150281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522,
+          "following_count": 298,
+          "like_count": 12513,
+          "listed_count": 0,
+          "media_count": 894,
+          "tweet_count": 5811
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-26T09:13:07.000Z",
+        "description": "Researcher and Author, with profound interest in ancient history. Holds the doctorate (PhD.) degree in History and specialisation in Archaeology. (999)",
+        "id": "1464160197828657153",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2108231767702528260",
+        "name": "Dr. M.F. Khan",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1464160197828657153/1638186008",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1486051209572061185/JhVPRW1c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137364,
+          "following_count": 90,
+          "like_count": 97216,
+          "listed_count": 979,
+          "media_count": 23273,
+          "tweet_count": 92496
+        },
+        "url": "",
+        "username": "Dr_TheHistories",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

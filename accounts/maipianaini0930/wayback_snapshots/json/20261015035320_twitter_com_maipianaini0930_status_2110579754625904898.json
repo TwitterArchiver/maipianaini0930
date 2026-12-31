@@ -1,0 +1,472 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109104411352125440"
+      ],
+      "media_source_tweet_id": [
+        "2109104693163229680"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Personal finance",
+          "id": "847888632711061504",
+          "name": "Personal finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+          "id": "67",
+          "name": "Interests and Hobbies"
+        },
+        "entity": {
+          "description": "Insurance",
+          "id": "1037076317722763265",
+          "name": "Insurance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Cities around the world",
+          "id": "156",
+          "name": "Cities"
+        },
+        "entity": {
+          "description": "Tokyo",
+          "id": "855095546553393152",
+          "name": "Tokyo"
+        }
+      }
+    ],
+    "conversation_id": "2110579754625904898",
+    "created_at": "2026-10-15T03:53:20.000Z",
+    "display_text_range": [
+      0,
+      129
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T04:53:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110579754625904898"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "132088078",
+          "start": 3,
+          "username": "___ka38___"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/DhCW5uciLE",
+          "end": 129,
+          "expanded_url": "https://x.com/___ka38___/status/2109104693163229680/photo/1",
+          "media_key": "3_2109104411352125440",
+          "start": 106,
+          "url": "https://t.co/DhCW5uciLE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110579754625904898",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2109104411352125440"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109104693163229680",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @___ka38___: 1933年（昭和8年）10月11日\n20代の男性。独身。東京市の郵便局に勤務しており、保険の外交営業をしている。秋の訪れを感じた日の日記。\nーーーーーーーーーーーーーーーーーー… https://t.co/DhCW5uciLE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1808,
+        "media_key": "3_2109104411352125440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUULSaDaUAAtcu2.jpg",
+        "width": 1304
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109104411352125440"
+          ],
+          "media_source_tweet_id": [
+            "2109104693163229680"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Personal finance",
+              "id": "847888632711061504",
+              "name": "Personal finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Insurance",
+              "id": "1037076317722763265",
+              "name": "Insurance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Tokyo",
+              "id": "855095546553393152",
+              "name": "Tokyo"
+            }
+          }
+        ],
+        "conversation_id": "2110579754625904898",
+        "created_at": "2026-10-15T03:53:20.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T04:53:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110579754625904898"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "132088078",
+              "start": 3,
+              "username": "___ka38___"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DhCW5uciLE",
+              "end": 129,
+              "expanded_url": "https://x.com/___ka38___/status/2109104693163229680/photo/1",
+              "media_key": "3_2109104411352125440",
+              "start": 106,
+              "url": "https://t.co/DhCW5uciLE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110579754625904898",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109104411352125440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109104693163229680",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @___ka38___: 1933年（昭和8年）10月11日\n20代の男性。独身。東京市の郵便局に勤務しており、保険の外交営業をしている。秋の訪れを感じた日の日記。\nーーーーーーーーーーーーーーーーーー… https://t.co/DhCW5uciLE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109104411352125440"
+          ]
+        },
+        "author_id": "132088078",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Personal finance",
+              "id": "847888632711061504",
+              "name": "Personal finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+              "id": "67",
+              "name": "Interests and Hobbies"
+            },
+            "entity": {
+              "description": "Insurance",
+              "id": "1037076317722763265",
+              "name": "Insurance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "Tokyo",
+              "id": "855095546553393152",
+              "name": "Tokyo"
+            }
+          }
+        ],
+        "conversation_id": "2109104693163229680",
+        "created_at": "2026-10-11T02:11:58.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T03:11:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109104693163229680"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DhCW5uciLE",
+              "end": 112,
+              "expanded_url": "https://x.com/___ka38___/status/2109104693163229680/photo/1",
+              "media_key": "3_2109104411352125440",
+              "start": 89,
+              "url": "https://t.co/DhCW5uciLE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109104693163229680",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109104411352125440"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "1933年（昭和8年）10月11日\n20代の男性。独身。東京市の郵便局に勤務しており、保険の外交営業をしている。秋の訪れを感じた日の日記。\nーーーーーーーーーーーーーーーーーー\n散歩に出た。さびしき街。一（ひと）しおさむさが身にしむ中秋の宵。夜店もまたさびしき姿で客を呼ぶ。すべてはさびしき秋、秋……。故郷の秋が思い出される。庭に咲く秋の色種。ススキの美しくもやさしき姿。真白なコスモスの花の咲きにおうアキの庭。\nーーーーーーーーーーーーーーーーーーー\n戦前の日記を読んでいると、当時の人々は、現在よりも季節の移り変わりには非常に敏感だ。おそらく冷暖房が完備された場所も少なく、一般の家屋はいまほど密閉されておらず、食べ物なども旬の物を食べる機会が多かったため気温や天候の変化を肌で感じる機会が多かったのだろう。\nそんなわけで、ご多分に漏れず、この日記の男性も、秋の到来にセンチメンタルな気分になってしまったようだ。\n\n昭和8年の出来事\n1月　ヒトラーが独首相になりナチス政権樹立\n2月　『蟹工船』の小林多喜二が特高警察により逮捕。拷問により殺される　2月　国際連盟が日本軍の満洲撤退勧告案を42対1で可決。松岡代表退場。\n3月　三陸地方大地震。津波により多くの被害が出る\n9月　伊勢丹が神田から移転し新宿に出店"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 32199,
+          "like_count": 171,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "1933年（昭和8年）10月11日\n20代の男性。独身。東京市の郵便局に勤務しており、保険の外交営業をしている。秋の訪れを感じた日の日記。\nーーーーーーーーーーーーーーーーーー https://t.co/DhCW5uciLE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2110579754625904898",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1790150281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 298,
+          "like_count": 12618,
+          "listed_count": 0,
+          "media_count": 902,
+          "tweet_count": 5873
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-04-12T07:17:30.000Z",
+        "description": "古本道楽。紙くずのようなものを集めています。ここでは主に蒐集した数千冊の手書き日記帳から誰かのある日を紹介します。※個人のご不要になった日記、処分に困った日記などありましたらお譲り下さい。お譲り頂いた日記のプライバシーは遵守いたします。そして取り扱いも提供者様のご意向（公開、非公開など）に従います。ご連絡はDMにて。",
+        "id": "132088078",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110357153861226646",
+        "name": "zk",
+        "pinned_tweet_id": "1918626613832397088",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25165,
+          "following_count": 1120,
+          "like_count": 5699,
+          "listed_count": 81,
+          "media_count": 1730,
+          "tweet_count": 9905
+        },
+        "url": "",
+        "username": "___ka38___",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

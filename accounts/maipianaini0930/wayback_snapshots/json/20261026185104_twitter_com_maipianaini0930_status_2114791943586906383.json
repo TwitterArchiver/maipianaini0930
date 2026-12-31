@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2114791922170834944"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2114791871956521117",
+    "created_at": "2026-10-26T18:51:04.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T19:51:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114791943586906383"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/lrEAk2Fs7b",
+          "end": 23,
+          "expanded_url": "https://x.com/maipianaini0930/status/2114791943586906383/video/1",
+          "media_key": "13_2114791922170834944",
+          "start": 0,
+          "url": "https://t.co/lrEAk2Fs7b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114791943586906383",
+    "in_reply_to_user_id": "1987138845058736133",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2114791922170834944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114791871956521117",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/lrEAk2Fs7b"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 3900,
+        "height": 1280,
+        "media_key": "13_2114791922170834944",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2114791922170834944/img/OAIdo8-wDpzMW9cC.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114791922170834944/vid/avc1/320x568/NVYTekUO0VWMEABt.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114791922170834944/vid/avc1/480x852/zUhCdu5suJlNqyW9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2114791922170834944/vid/avc1/720x1280/EhZ-CO5UrEK7Ygjn.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2114791922170834944/pl/YAPlLqRL5jdXKWYT.m3u8"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "height": 2532,
+        "media_key": "3_2114791862221561856",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVk__nmaYAAoG95.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2114791922170834944"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2114791871956521117",
+        "created_at": "2026-10-26T18:51:04.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T19:51:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114791943586906383"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/lrEAk2Fs7b",
+              "end": 23,
+              "expanded_url": "https://x.com/maipianaini0930/status/2114791943586906383/video/1",
+              "media_key": "13_2114791922170834944",
+              "start": 0,
+              "url": "https://t.co/lrEAk2Fs7b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114791943586906383",
+        "in_reply_to_user_id": "1987138845058736133",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2114791922170834944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114791871956521117",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/lrEAk2Fs7b"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114791862221561856"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114791871956521117",
+        "created_at": "2026-10-26T18:50:47.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T19:50:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114791871956521117"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7q4q15W2MH",
+              "end": 32,
+              "expanded_url": "https://x.com/maipianaini0930/status/2114791871956521117/photo/1",
+              "media_key": "3_2114791862221561856",
+              "start": 9,
+              "url": "https://t.co/7q4q15W2MH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114791871956521117",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114791862221561856"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "真见你妈大鬼了🤮 https://t.co/7q4q15W2MH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2114791943586906383",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 528,
+          "following_count": 295,
+          "like_count": 12709,
+          "listed_count": 0,
+          "media_count": 913,
+          "tweet_count": 5955
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

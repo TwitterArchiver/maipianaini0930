@@ -1,0 +1,345 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2131501782543245689",
+    "created_at": "2026-12-13T19:18:53.000Z",
+    "display_text_range": [
+      17,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T20:18:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132193560648974729"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1073598060339576832",
+          "start": 0,
+          "username": "TheExtremeMusi1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132193560648974729",
+    "in_reply_to_user_id": "1073598060339576832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131501782543245689",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TheExtremeMusi1 有一次我坐在沙发上抽大麻 前面就有一台电视 然后我不停担心会被它吃的一干二净"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 600,
+        "media_key": "3_2131315637305618432",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZP0R6nWMAAApF2.png",
+        "width": 600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2131501782543245689",
+        "created_at": "2026-12-13T19:18:53.000Z",
+        "display_text_range": [
+          17,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T20:18:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132193560648974729"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1073598060339576832",
+              "start": 0,
+              "username": "TheExtremeMusi1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132193560648974729",
+        "in_reply_to_user_id": "1073598060339576832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131501782543245689",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TheExtremeMusi1 有一次我坐在沙发上抽大麻 前面就有一台电视 然后我不停担心会被它吃的一干二净"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131315637305618432"
+          ]
+        },
+        "author_id": "1073598060339576832",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "David Bowie",
+              "id": "820001111117479936",
+              "name": "David Bowie"
+            }
+          },
+          {
+            "domain": {
+              "description": "A musician in the world, like Adele or Bob Dylan",
+              "id": "54",
+              "name": "Musician"
+            },
+            "entity": {
+              "description": "David Bowie",
+              "id": "820001111117479936",
+              "name": "David Bowie"
+            }
+          },
+          {
+            "domain": {
+              "description": "A category for a musical style, like Pop, Rock, or Rap",
+              "id": "55",
+              "name": "Music Genre"
+            },
+            "entity": {
+              "description": "Rock",
+              "id": "806571747730341888",
+              "name": "Rock"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Rock",
+              "id": "806571747730341888",
+              "name": "Rock"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "David Bowie",
+              "id": "820001111117479936",
+              "name": "David Bowie"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Music and radio",
+              "id": "847524658970636288",
+              "name": "Music"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Classic Rock",
+              "id": "1108100469778345984",
+              "name": "Classic rock"
+            }
+          }
+        ],
+        "conversation_id": "2131501782543245689",
+        "created_at": "2026-12-11T21:30:01.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T22:30:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131501782543245689"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jlcUZIgUkf",
+              "end": 78,
+              "expanded_url": "https://x.com/TheExtremeMusi1/status/2131501782543245689/photo/1",
+              "media_key": "3_2131315637305618432",
+              "start": 55,
+              "url": "https://t.co/jlcUZIgUkf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131501782543245689",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2131315637305618432"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 6544,
+          "like_count": 387,
+          "quote_count": 6,
+          "reply_count": 46,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "Are you a fan of David Bowie's 'Station To Station'??? https://t.co/jlcUZIgUkf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2132193560648974729",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797189262",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 550,
+          "following_count": 269,
+          "like_count": 12981,
+          "listed_count": 0,
+          "media_count": 941,
+          "tweet_count": 6099
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-14T15:18:18.000Z",
+        "description": "Music is Life",
+        "id": "1073598060339576832",
+        "is_identity_verified": false,
+        "location": "Louth, Ireland",
+        "most_recent_tweet_id": "2132188812948504641",
+        "name": "The Extreme Music Enthusiast",
+        "pinned_tweet_id": "2129855934952305121",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1073598060339576832/1668212333",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1073598717360525312/luRQPktO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 118797,
+          "following_count": 11,
+          "like_count": 376839,
+          "listed_count": 377,
+          "media_count": 60108,
+          "tweet_count": 108671
+        },
+        "url": "",
+        "username": "TheExtremeMusi1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2125282871405584384"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2125283049680282075",
+    "created_at": "2026-11-24T17:38:59.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T18:38:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125283049680282075"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/cH4hy7xrxT",
+          "end": 23,
+          "expanded_url": "https://x.com/maipianaini0930/status/2125283049680282075/video/1",
+          "media_key": "13_2125282871405584384",
+          "start": 0,
+          "url": "https://t.co/cH4hy7xrxT"
+        },
+        {
+          "display_url": "x.com/maipianaini093…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/maipianaini0930/status/2125248484932755902",
+          "start": 24,
+          "url": "https://t.co/hb8DLNdJ3s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125283049680282075",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2125282871405584384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125248484932755902",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/cH4hy7xrxT https://t.co/hb8DLNdJ3s"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 66565,
+        "height": 1280,
+        "media_key": "13_2125282871405584384",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125282871405584384/img/LLGe7iiQsBodVe3H.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125282871405584384/vid/avc1/320x568/wBrQNE6ejk9GnfwK.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125282871405584384/vid/avc1/480x852/n60NPeuVSpI398R7.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125282871405584384/vid/avc1/720x1280/YfIJWq0O5915TgSx.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125282871405584384/pl/2Y0Zu0eSDtYmynob.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125282871405584384"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2125283049680282075",
+        "created_at": "2026-11-24T17:38:59.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T18:38:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125283049680282075"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cH4hy7xrxT",
+              "end": 23,
+              "expanded_url": "https://x.com/maipianaini0930/status/2125283049680282075/video/1",
+              "media_key": "13_2125282871405584384",
+              "start": 0,
+              "url": "https://t.co/cH4hy7xrxT"
+            },
+            {
+              "display_url": "x.com/maipianaini093…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/maipianaini0930/status/2125248484932755902",
+              "start": 24,
+              "url": "https://t.co/hb8DLNdJ3s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125283049680282075",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2125282871405584384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125248484932755902",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/cH4hy7xrxT https://t.co/hb8DLNdJ3s"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2125248484932755902",
+        "created_at": "2026-11-24T15:21:38.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T16:21:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125248484932755902"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125248484932755902",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 136,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "天生擅长偷盗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2125283049680282075",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120825267191242752/LZT0fA6u_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 544,
+          "following_count": 278,
+          "like_count": 12915,
+          "listed_count": 0,
+          "media_count": 933,
+          "tweet_count": 6048
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

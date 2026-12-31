@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2133891592419238300",
+    "created_at": "2026-12-18T17:30:23.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T18:30:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133978193606705282"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1677732423667445760",
+          "start": 0,
+          "username": "wuerbangbang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133978193606705282",
+    "in_reply_to_user_id": "1677732423667445760",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133891592419238300",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wuerbangbang 老大哥在盯着你呢"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1574,
+        "media_key": "3_2133891587033731072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0bF7JXEAAw1a0.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2133891592419238300",
+        "created_at": "2026-12-18T17:30:23.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T18:30:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133978193606705282"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1677732423667445760",
+              "start": 0,
+              "username": "wuerbangbang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133978193606705282",
+        "in_reply_to_user_id": "1677732423667445760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133891592419238300",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wuerbangbang 老大哥在盯着你呢"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133891587033731072"
+          ]
+        },
+        "author_id": "1677732423667445760",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596731871232",
+              "name": "Banking - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1263456476766466049",
+              "name": "Monzo"
+            }
+          }
+        ],
+        "conversation_id": "2133891592419238300",
+        "created_at": "2026-12-18T11:46:16.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T12:46:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2133891592419238300"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dBaD5Z6R7O",
+              "end": 165,
+              "expanded_url": "https://x.com/wuerbangbang/status/2133891592419238300/photo/1",
+              "media_key": "3_2133891587033731072",
+              "start": 142,
+              "url": "https://t.co/dBaD5Z6R7O"
+            },
+            {
+              "display_url": "x.com/wuerbangbang/s…",
+              "end": 189,
+              "expanded_url": "https://twitter.com/wuerbangbang/status/2112422135830642740",
+              "start": 166,
+              "url": "https://t.co/BtvYU70S2p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133891592419238300",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133891587033731072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我真服了反诈中心了。我在英国办了汇丰的卡后，就把留基委和家里给我的钱转到这张卡用。上次转了之后，反诈中心就打电话来问我是不是被诈骗了，为什么要往境外的银行卡汇款。我告诉他们原委，他们说怪不得收款人是你名字拼音呢（我心想这不sb吗💧）。本来以为就算了，前几天我又转了一次钱，今天凌晨4点他们又打过来，我迷迷糊糊接了，说是上海徐汇什么警察的，我就直接挂了。然后夺命连环call，我一看来电显示是反诈中心，就没好气地开了飞行模式接着睡。今天早上起床取消飞行模式，直接炸了，我爸视频过来说警察联系到我的辅导员，辅导员又打电话给他，问是不是被诈骗了，我妈都吓死了。我解释完后辅导员又打电话来，我又解释一遍；然后前女友也打电话过来，叒解释一遍（因为公派留学要填两个担保人，征得她同意后填了她）……\n\n我郁闷的是反诈中心为啥消息不通，难道我还要汇一次就准备凌晨接电话给他们解释一次吗？我这万把块这么上心，人家那些地下钱庄几百上千万的不照样转出去💧。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 67,
+          "impression_count": 68598,
+          "like_count": 265,
+          "quote_count": 5,
+          "reply_count": 60,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112422135830642740",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我真服了反诈中心了。我在英国办了汇丰的卡后，就把留基委和家里给我的钱转到这张卡用。上次转了之后，反诈中心就打电话来问我是不是被诈骗了，为什么要往境外的银行卡汇款。我告诉他们原委，他们说怪不得收款人是你名字拼音呢（我心想这不sb吗💧）。本来以为就算了，前几天我又转了一次钱，今天凌晨4 https://t.co/dBaD5Z6R7O https://t.co/BtvYU70S2p"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2133978193606705282",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797338970",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 559,
+          "following_count": 274,
+          "like_count": 13084,
+          "listed_count": 0,
+          "media_count": 954,
+          "tweet_count": 6158
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-08T17:32:43.000Z",
+        "description": "北大中文本硕，苗族，民俗学博士，国博前馆员。文史艺术、书画篆刻、三俗烂梗、旅游爱好者。对世界有旺盛的探索欲，想多认识有趣的人🤒PhDing of folklore, graduated from @PKU1898, Miao,  lover of history, heritage, art & tour🪭🐾🏺",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 106,
+                "start": 98,
+                "username": "PKU1898"
+              }
+            ]
+          }
+        },
+        "id": "1677732423667445760",
+        "is_identity_verified": false,
+        "location": "跳回三界内，待在五行中。",
+        "most_recent_tweet_id": "2133978094172008716",
+        "name": "吴二棒",
+        "pinned_tweet_id": "2081742878100140191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1677732423667445760/1761447059",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2010919161988595713/rE9mkr0o_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14915,
+          "following_count": 872,
+          "like_count": 33834,
+          "listed_count": 70,
+          "media_count": 4189,
+          "tweet_count": 14198
+        },
+        "url": "",
+        "username": "wuerbangbang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

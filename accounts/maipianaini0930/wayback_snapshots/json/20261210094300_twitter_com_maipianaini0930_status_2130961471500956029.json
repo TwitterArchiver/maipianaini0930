@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2130961471500956029",
+    "created_at": "2026-12-10T09:43:00.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T10:43:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130961471500956029"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1464996106757099526",
+          "start": 3,
+          "username": "emiliorenzi22"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130961471500956029",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 724
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130457686999261424",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @emiliorenzi22: Roberto Bolaño. El último poeta maldito, el último perro romántico. La revancha de todos los escritores pobres, criados…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 717,
+        "media_key": "3_2130457634901770240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZDn7mlWwAAGdwa.jpg",
+        "width": 742
+      },
+      {
+        "height": 1359,
+        "media_key": "3_2130457658683424768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZDn8_LWAAAvDSz.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2130961471500956029",
+        "created_at": "2026-12-10T09:43:00.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T10:43:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130961471500956029"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1464996106757099526",
+              "start": 3,
+              "username": "emiliorenzi22"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130961471500956029",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 724
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130457686999261424",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @emiliorenzi22: Roberto Bolaño. El último poeta maldito, el último perro romántico. La revancha de todos los escritores pobres, criados…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130457634901770240",
+            "3_2130457658683424768"
+          ]
+        },
+        "author_id": "1464996106757099526",
+        "conversation_id": "2130457686999261424",
+        "created_at": "2026-12-09T00:21:09.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T01:21:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130457686999261424"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2aMld853OY",
+              "end": 298,
+              "expanded_url": "https://x.com/emiliorenzi22/status/2130457686999261424/photo/1",
+              "media_key": "3_2130457634901770240",
+              "start": 275,
+              "url": "https://t.co/2aMld853OY"
+            },
+            {
+              "display_url": "pic.x.com/2aMld853OY",
+              "end": 298,
+              "expanded_url": "https://x.com/emiliorenzi22/status/2130457686999261424/photo/2",
+              "media_key": "3_2130457658683424768",
+              "start": 275,
+              "url": "https://t.co/2aMld853OY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130457686999261424",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "3_2130457634901770240"
+          },
+          {
+            "media_key": "3_2130457658683424768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1295,
+          "impression_count": 141874,
+          "like_count": 4532,
+          "quote_count": 72,
+          "reply_count": 24,
+          "retweet_count": 724
+        },
+        "reply_settings": "everyone",
+        "text": "Roberto Bolaño. El último poeta maldito, el último perro romántico. La revancha de todos los escritores pobres, criados con libros de segunda mano, sin masters en europa, ni contactos en el mundillo. La convicción de la escritura como estilo. El trabajo. La pelea constante. https://t.co/2aMld853OY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire 偏爱 平平安安 静好\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2130961471500956029",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1796827296",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 551,
+          "following_count": 273,
+          "like_count": 12945,
+          "listed_count": 0,
+          "media_count": 937,
+          "tweet_count": 6080
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-28T16:35:09.000Z",
+        "description": "Posthumanismo bolchevique con características tupamaras. Internacionalista y culturalmente argentino. De Peñarol.\nDocente de Historia. Escribidor.",
+        "id": "1464996106757099526",
+        "is_identity_verified": false,
+        "location": "Uruguay, Argentina",
+        "most_recent_tweet_id": "2130832474863292704",
+        "name": "Emilio Renzi",
+        "pinned_tweet_id": "2128111348894642653",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1464996106757099526/1761266622",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1981521686542405632/EwHpGeAe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 516,
+          "following_count": 531,
+          "like_count": 1639,
+          "listed_count": 1,
+          "media_count": 51,
+          "tweet_count": 987
+        },
+        "url": "",
+        "username": "emiliorenzi22",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

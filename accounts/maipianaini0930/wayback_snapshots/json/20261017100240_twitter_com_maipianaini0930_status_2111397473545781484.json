@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111397468680458240"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2111113056361365958",
+    "created_at": "2026-10-17T10:02:40.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T11:02:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111397473545781484"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2012429566476783616",
+          "start": 0,
+          "username": "DataOfStats"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WDAAEokWAj",
+          "end": 45,
+          "expanded_url": "https://x.com/maipianaini0930/status/2111397473545781484/photo/1",
+          "media_key": "3_2111397468680458240",
+          "start": 22,
+          "url": "https://t.co/WDAAEokWAj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111397473545781484",
+    "in_reply_to_user_id": "2012429566476783616",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111397468680458240"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111113056361365958",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DataOfStats 咋没看见这个人呢 https://t.co/WDAAEokWAj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 452,
+        "media_key": "3_2111397468680458240",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0wz6RbkAAA2TX.jpg",
+        "width": 441
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2111113049767833600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUwuIjQacAAan1u.jpg",
+        "width": 1031
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111397468680458240"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2111113056361365958",
+        "created_at": "2026-10-17T10:02:40.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T11:02:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111397473545781484"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2012429566476783616",
+              "start": 0,
+              "username": "DataOfStats"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WDAAEokWAj",
+              "end": 45,
+              "expanded_url": "https://x.com/maipianaini0930/status/2111397473545781484/photo/1",
+              "media_key": "3_2111397468680458240",
+              "start": 22,
+              "url": "https://t.co/WDAAEokWAj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111397473545781484",
+        "in_reply_to_user_id": "2012429566476783616",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111397468680458240"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111113056361365958",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DataOfStats 咋没看见这个人呢 https://t.co/WDAAEokWAj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111113049767833600"
+          ]
+        },
+        "author_id": "2012429566476783616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1554223505222225920",
+              "name": "Osama bin Laden"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1554223505222225920",
+              "name": "Osama bin Laden"
+            }
+          }
+        ],
+        "conversation_id": "2111113056361365958",
+        "created_at": "2026-10-16T15:12:29.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T16:12:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111113056361365958"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QoTnFlGoDT",
+              "end": 299,
+              "expanded_url": "https://x.com/DataOfStats/status/2111113056361365958/photo/1",
+              "media_key": "3_2111113049767833600",
+              "start": 276,
+              "url": "https://t.co/QoTnFlGoDT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111113056361365958",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111113049767833600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Top 50 Most Hated People in History 💀\n\n1. 🇩🇪 Adolf Hitler\n2. 🇷🇺 Joseph Stalin\n3. 🇰🇭 Pol Pot\n4. 🇧🇪 Leopold II of Belgium\n5. 🇨🇳 Mao Zedong\n6. 🇮🇹 Benito Mussolini\n7. 🇩🇪 Heinrich Himmler\n8. 🇸🇦 Osama bin Laden\n9. 🇮🇶 Saddam Hussein\n10. 🇺🇬 Idi Amin\n11. 🇩🇪 Joseph Goebbels\n12. 🇰🇵 Kim Jong-un\n13. 🇰🇵 Kim Jong-il\n14. 🇷🇸 Slobodan Milošević\n15. 🇪🇹 Mengistu Haile Mariam\n16. 🇯🇵 Hideki Tojo\n17. 🇷🇸 Ratko Mladić\n18. 🇨🇱 Augusto Pinochet\n19. 🇿🇼 Robert Mugabe\n20. 🇱🇾 Muammar Gaddafi\n21. 🇸🇾 Bashar al-Assad\n22. 🇨🇺 Fidel Castro\n23. 🇦🇱 Enver Hoxha\n24. 🇪🇸 Francisco Franco\n25. 🇷🇺 Lavrentiy Beria\n26. 🇩🇪 Reinhard Heydrich\n27. 🇮🇶 Abu Bakr al-Baghdadi\n28. 🇯🇴 Abu Musab al-Zarqawi\n29. 🇺🇬 Joseph Kony\n30. 🇨🇴 Pablo Escobar\n31. 🇲🇽 Joaquín 'El Chapo' Guzmán\n32. 🇺🇸 Charles Manson\n33. 🇺🇸 Ted Bundy\n34. 🇺🇸 Jeffrey Dahmer\n35. 🇬🇧 Jack the Ripper\n36. 🇷🇴 Vlad the Impaler\n37. 🇮🇹 Nero\n38. 🇮🇹 Caligula\n39. 🇫🇷 Maximilien Robespierre\n40. 🇭🇺 Attila the Hun\n41. 🇯🇵 Hirohito\n42. 🇨🇩 Mobutu Sese Seko\n43. 🇷🇺 Rasputin\n44. 🇮🇹 Christopher Columbus\n45. 🇪🇸 Hernán Cortés\n46. 🇬🇧 King John of England\n47. 🇬🇧 Henry VIII\n48. 🇩🇪 Reinhard Gehlen\n49. 🏴‍☠️ Edward 'Blackbeard' Teach\n50. 🇲🇳 Genghis Khan\n\n📊 Source: Historical Rankings / Global Public Perception."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2281,
+          "impression_count": 3191874,
+          "like_count": 2614,
+          "quote_count": 626,
+          "reply_count": 2109,
+          "retweet_count": 397
+        },
+        "reply_settings": "everyone",
+        "text": "Top 50 Most Hated People in History 💀\n\n1. 🇩🇪 Adolf Hitler\n2. 🇷🇺 Joseph Stalin\n3. 🇰🇭 Pol Pot\n4. 🇧🇪 Leopold II of Belgium\n5. 🇨🇳 Mao Zedong\n6. 🇮🇹 Benito Mussolini\n7. 🇩🇪 Heinrich Himmler\n8. 🇸🇦 Osama bin Laden\n9. 🇮🇶 Saddam Hussein\n10. 🇺🇬 Idi Amin\n11. 🇩🇪 Joseph Goebbels\n12. 🇰🇵 Kim https://t.co/QoTnFlGoDT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2111397473545781484",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1790150281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 298,
+          "like_count": 12604,
+          "listed_count": 0,
+          "media_count": 904,
+          "tweet_count": 5885
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-17T07:39:41.000Z",
+        "description": "Population • Economy • Rankings • History • Maps • Sports • Weird Facts Making the World make sense, one number at a time 📈🌎",
+        "id": "2012429566476783616",
+        "is_identity_verified": true,
+        "location": "Global",
+        "most_recent_tweet_id": "2111386318362365973",
+        "name": "Data Of Statistics",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012429566476783616/1775311810",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012813571692900353/o4kuB_KG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23608,
+          "following_count": 24,
+          "like_count": 14852,
+          "listed_count": 70,
+          "media_count": 3085,
+          "tweet_count": 6741
+        },
+        "url": "",
+        "username": "DataOfStats",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

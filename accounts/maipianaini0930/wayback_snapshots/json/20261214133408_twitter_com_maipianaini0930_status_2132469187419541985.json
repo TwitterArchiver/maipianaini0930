@@ -1,0 +1,412 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2132284124287119360"
+      ],
+      "media_source_tweet_id": [
+        "2132284219166527775"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2132469187419541985",
+    "created_at": "2026-12-14T13:34:08.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T14:34:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132469187419541985"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1947363579155374080",
+          "start": 3,
+          "username": "malditomikke"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2Ku14DBmGe",
+          "end": 71,
+          "expanded_url": "https://x.com/malditomikke/status/2132284219166527775/photo/1",
+          "media_key": "3_2132284124287119360",
+          "start": 48,
+          "url": "https://t.co/2Ku14DBmGe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132469187419541985",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2132284124287119360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 88
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132284219166527775",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @malditomikke: Nailbomb - Point Blank (1994) https://t.co/2Ku14DBmGe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3000,
+        "media_key": "3_2132284124287119360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdlHRxWsAAC16H.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2132284143614545920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdlIZxX0AApT0K.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2132284156763623424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdlJKwW0AASByS.jpg",
+        "width": 4000
+      },
+      {
+        "height": 4000,
+        "media_key": "3_2132284173410779137",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdlKIxWQAEH6hD.jpg",
+        "width": 3000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2132284190133473280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdlLHEWUAAEl4K.jpg",
+        "width": 4000
+      },
+      {
+        "height": 3000,
+        "media_key": "3_2132284205501399040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZdlMAUWQAAEOf7.jpg",
+        "width": 4000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132284124287119360"
+          ],
+          "media_source_tweet_id": [
+            "2132284219166527775"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2132469187419541985",
+        "created_at": "2026-12-14T13:34:08.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T14:34:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132469187419541985"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1947363579155374080",
+              "start": 3,
+              "username": "malditomikke"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2Ku14DBmGe",
+              "end": 71,
+              "expanded_url": "https://x.com/malditomikke/status/2132284219166527775/photo/1",
+              "media_key": "3_2132284124287119360",
+              "start": 48,
+              "url": "https://t.co/2Ku14DBmGe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132469187419541985",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2132284124287119360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 88
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132284219166527775",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @malditomikke: Nailbomb - Point Blank (1994) https://t.co/2Ku14DBmGe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132284124287119360",
+            "3_2132284143614545920",
+            "3_2132284156763623424",
+            "3_2132284173410779137",
+            "3_2132284190133473280",
+            "3_2132284205501399040"
+          ]
+        },
+        "author_id": "1947363579155374080",
+        "conversation_id": "2132284219166527775",
+        "created_at": "2026-12-14T01:19:08.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T02:19:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132284219166527775"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2Ku14DBmGe",
+              "end": 53,
+              "expanded_url": "https://x.com/malditomikke/status/2132284219166527775/photo/1",
+              "media_key": "3_2132284124287119360",
+              "start": 30,
+              "url": "https://t.co/2Ku14DBmGe"
+            },
+            {
+              "display_url": "pic.x.com/2Ku14DBmGe",
+              "end": 53,
+              "expanded_url": "https://x.com/malditomikke/status/2132284219166527775/photo/2",
+              "media_key": "3_2132284143614545920",
+              "start": 30,
+              "url": "https://t.co/2Ku14DBmGe"
+            },
+            {
+              "display_url": "pic.x.com/2Ku14DBmGe",
+              "end": 53,
+              "expanded_url": "https://x.com/malditomikke/status/2132284219166527775/photo/3",
+              "media_key": "3_2132284156763623424",
+              "start": 30,
+              "url": "https://t.co/2Ku14DBmGe"
+            },
+            {
+              "display_url": "pic.x.com/2Ku14DBmGe",
+              "end": 53,
+              "expanded_url": "https://x.com/malditomikke/status/2132284219166527775/photo/4",
+              "media_key": "3_2132284173410779137",
+              "start": 30,
+              "url": "https://t.co/2Ku14DBmGe"
+            },
+            {
+              "display_url": "pic.x.com/2Ku14DBmGe",
+              "end": 53,
+              "expanded_url": "https://x.com/malditomikke/status/2132284219166527775/photo/5",
+              "media_key": "3_2132284190133473280",
+              "start": 30,
+              "url": "https://t.co/2Ku14DBmGe"
+            },
+            {
+              "display_url": "pic.x.com/2Ku14DBmGe",
+              "end": 53,
+              "expanded_url": "https://x.com/malditomikke/status/2132284219166527775/photo/6",
+              "media_key": "3_2132284205501399040",
+              "start": 30,
+              "url": "https://t.co/2Ku14DBmGe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132284219166527775",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2132284124287119360"
+          },
+          {
+            "media_key": "3_2132284143614545920"
+          },
+          {
+            "media_key": "3_2132284156763623424"
+          },
+          {
+            "media_key": "3_2132284173410779137"
+          },
+          {
+            "media_key": "3_2132284190133473280"
+          },
+          {
+            "media_key": "3_2132284205501399040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 5530,
+          "like_count": 459,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 88
+        },
+        "reply_settings": "everyone",
+        "text": "Nailbomb - Point Blank (1994) https://t.co/2Ku14DBmGe"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦡@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2132469187419541985",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1797189262",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 548,
+          "following_count": 268,
+          "like_count": 12968,
+          "listed_count": 0,
+          "media_count": 942,
+          "tweet_count": 6105
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-21T18:30:54.000Z",
+        "description": "no twitter desde 2009, anarquismo, metal extremo, ocultismo, misantropia, perturbado, paranoico, sensato e coletor de almas \n\nhttps://t.co/e1QRWNXohX",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "last.fm/user/mikeesss",
+                "end": 149,
+                "expanded_url": "http://last.fm/user/mikeesss",
+                "start": 126,
+                "url": "https://t.co/e1QRWNXohX"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/demomikke",
+                "end": 23,
+                "expanded_url": "http://instagram.com/demomikke",
+                "start": 0,
+                "url": "https://t.co/vvamc2dcNy"
+              }
+            ]
+          }
+        },
+        "id": "1947363579155374080",
+        "is_identity_verified": false,
+        "location": "Brazil",
+        "most_recent_tweet_id": "2132434810224128275",
+        "name": "o pai de baphomet",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947363579155374080/1795002286",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004792025825112064/F8hupneK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 193,
+          "following_count": 526,
+          "like_count": 9021,
+          "listed_count": 0,
+          "media_count": 263,
+          "tweet_count": 3587
+        },
+        "url": "https://t.co/vvamc2dcNy",
+        "username": "malditomikke",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

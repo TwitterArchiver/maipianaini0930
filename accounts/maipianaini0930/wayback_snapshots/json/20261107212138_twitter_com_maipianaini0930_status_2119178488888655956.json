@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2119178382072291328"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2119178488888655956",
+    "created_at": "2026-11-07T21:21:38.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T22:21:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119178488888655956"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/4HC4vI7IXD",
+          "end": 31,
+          "expanded_url": "https://x.com/maipianaini0930/status/2119178488888655956/video/1",
+          "media_key": "13_2119178382072291328",
+          "start": 8,
+          "url": "https://t.co/4HC4vI7IXD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119178488888655956",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2119178382072291328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我的口袋大展示 https://t.co/4HC4vI7IXD"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 50068,
+        "height": 1280,
+        "media_key": "13_2119178382072291328",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2119178382072291328/img/p0MFWaU7jKH2nATK.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119178382072291328/vid/avc1/320x568/8nUEsTgSQQT9qwRA.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119178382072291328/vid/avc1/480x852/7Nsb5vCOY6zu6MIz.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2119178382072291328/vid/avc1/720x1280/zIaPyIisHPd9zTqG.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2119178382072291328/pl/cqtkbf--I31yHlHY.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2119178382072291328"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2119178488888655956",
+        "created_at": "2026-11-07T21:21:38.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T22:21:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119178488888655956"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/4HC4vI7IXD",
+              "end": 31,
+              "expanded_url": "https://x.com/maipianaini0930/status/2119178488888655956/video/1",
+              "media_key": "13_2119178382072291328",
+              "start": 8,
+              "url": "https://t.co/4HC4vI7IXD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119178488888655956",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2119178382072291328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的口袋大展示 https://t.co/4HC4vI7IXD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n@konakona1o\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              },
+              {
+                "end": 24,
+                "start": 13,
+                "username": "konakona1o"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2119178488888655956",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119166763359485952/0ZjKqR9m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 537,
+          "following_count": 289,
+          "like_count": 12816,
+          "listed_count": 0,
+          "media_count": 922,
+          "tweet_count": 5998
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111867125124018177",
+        "3_2111867125220483072"
+      ],
+      "media_source_tweet_id": [
+        "2111867143281385526",
+        "2111867143281385526"
+      ]
+    },
+    "author_id": "1987138845058736133",
+    "conversation_id": "2112193362535330292",
+    "created_at": "2026-10-19T14:45:14.000Z",
+    "display_text_range": [
+      0,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T15:45:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112193362535330292"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "96203607",
+          "start": 3,
+          "username": "gramafonignesi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pIHdmICAdV",
+          "end": 84,
+          "expanded_url": "https://x.com/gramafonignesi/status/2111867143281385526/photo/1",
+          "media_key": "3_2111867125124018177",
+          "start": 61,
+          "url": "https://t.co/pIHdmICAdV"
+        },
+        {
+          "display_url": "pic.x.com/pIHdmICAdV",
+          "end": 84,
+          "expanded_url": "https://x.com/gramafonignesi/status/2111867143281385526/photo/1",
+          "media_key": "3_2111867125220483072",
+          "start": 61,
+          "url": "https://t.co/pIHdmICAdV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112193362535330292",
+    "lang": "tr",
+    "media_metadata": [
+      {
+        "media_key": "3_2111867125124018177"
+      },
+      {
+        "media_key": "3_2111867125220483072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 42
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111867143281385526",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gramafonignesi: İki sanat eseri arasında hiçbir fark yok https://t.co/pIHdmICAdV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 788,
+        "media_key": "3_2111867125124018177",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7b9g3XsAEYUJT.jpg",
+        "width": 1392
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2111867125220483072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7b9hOXoAAntb7.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111867125124018177",
+            "3_2111867125220483072"
+          ],
+          "media_source_tweet_id": [
+            "2111867143281385526",
+            "2111867143281385526"
+          ]
+        },
+        "author_id": "1987138845058736133",
+        "conversation_id": "2112193362535330292",
+        "created_at": "2026-10-19T14:45:14.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T15:45:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112193362535330292"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "96203607",
+              "start": 3,
+              "username": "gramafonignesi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pIHdmICAdV",
+              "end": 84,
+              "expanded_url": "https://x.com/gramafonignesi/status/2111867143281385526/photo/1",
+              "media_key": "3_2111867125124018177",
+              "start": 61,
+              "url": "https://t.co/pIHdmICAdV"
+            },
+            {
+              "display_url": "pic.x.com/pIHdmICAdV",
+              "end": 84,
+              "expanded_url": "https://x.com/gramafonignesi/status/2111867143281385526/photo/1",
+              "media_key": "3_2111867125220483072",
+              "start": 61,
+              "url": "https://t.co/pIHdmICAdV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112193362535330292",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "3_2111867125124018177"
+          },
+          {
+            "media_key": "3_2111867125220483072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 42
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111867143281385526",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gramafonignesi: İki sanat eseri arasında hiçbir fark yok https://t.co/pIHdmICAdV"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111867125124018177",
+            "3_2111867125220483072"
+          ]
+        },
+        "author_id": "96203607",
+        "conversation_id": "2111867143281385526",
+        "created_at": "2026-10-18T17:08:58.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T18:08:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111867143281385526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pIHdmICAdV",
+              "end": 64,
+              "expanded_url": "https://x.com/gramafonignesi/status/2111867143281385526/photo/1",
+              "media_key": "3_2111867125124018177",
+              "start": 41,
+              "url": "https://t.co/pIHdmICAdV"
+            },
+            {
+              "display_url": "pic.x.com/pIHdmICAdV",
+              "end": 64,
+              "expanded_url": "https://x.com/gramafonignesi/status/2111867143281385526/photo/1",
+              "media_key": "3_2111867125220483072",
+              "start": 41,
+              "url": "https://t.co/pIHdmICAdV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111867143281385526",
+        "lang": "tr",
+        "media_metadata": [
+          {
+            "media_key": "3_2111867125124018177"
+          },
+          {
+            "media_key": "3_2111867125220483072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 7966,
+          "like_count": 1132,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 42
+        },
+        "reply_settings": "everyone",
+        "text": "İki sanat eseri arasında hiçbir fark yok https://t.co/pIHdmICAdV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@konakonalo\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 1,
+                "username": "konakonalo"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2112193362535330292",
+        "name": "fuckeveryone🇵🇸",
+        "pinned_tweet_id": "2108423984782221558",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1790150281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101710844707196928/MUahgnme_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 527,
+          "following_count": 296,
+          "like_count": 12636,
+          "listed_count": 0,
+          "media_count": 907,
+          "tweet_count": 5902
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-12-11T20:49:15.000Z",
+        "description": "A Targaryen alone in the world is a terrible thing 🐉 Rhaegarcı",
+        "id": "96203607",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112177660092883299",
+        "name": "Seyma",
+        "pinned_tweet_id": "1935410438268744070",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/96203607/1774367679",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1899928531062198272/Eh8D0qhX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1255,
+          "following_count": 435,
+          "like_count": 45998,
+          "listed_count": 0,
+          "media_count": 791,
+          "tweet_count": 8823
+        },
+        "url": "",
+        "username": "gramafonignesi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

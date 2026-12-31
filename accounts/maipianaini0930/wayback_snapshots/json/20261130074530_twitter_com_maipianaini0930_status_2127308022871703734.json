@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1987138845058736133",
+    "conversation_id": "2127308022871703734",
+    "created_at": "2026-11-30T07:45:30.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T08:45:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127308022871703734"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2121155346882592768",
+          "start": 3,
+          "username": "aixelaisonfire"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127308022871703734",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127059894671143186",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aixelaisonfire: 麦片刚刚问我“你爱我吗”，我点点头，麦片也点点头，然后我摇摇头，麦片轻轻摁着我的头让我又点了两下头"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1987138845058736133",
+        "conversation_id": "2127308022871703734",
+        "created_at": "2026-11-30T07:45:30.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:45:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127308022871703734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2121155346882592768",
+              "start": 3,
+              "username": "aixelaisonfire"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127308022871703734",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127059894671143186",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aixelaisonfire: 麦片刚刚问我“你爱我吗”，我点点头，麦片也点点头，然后我摇摇头，麦片轻轻摁着我的头让我又点了两下头"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2121155346882592768",
+        "conversation_id": "2127059894671143186",
+        "created_at": "2026-11-29T15:19:32.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:19:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127059894671143186"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127059894671143186",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 500,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "麦片刚刚问我“你爱我吗”，我点点头，麦片也点点头，然后我摇摇头，麦片轻轻摁着我的头让我又点了两下头"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-08T12:44:23.000Z",
+        "description": "🦔@aixelaisonfire\n同时带着自尊和傲慢自厌吧\n条子和市侩滚你坟里去，记得盖好骨灰盒😂👌",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 1,
+                "username": "aixelaisonfire"
+              }
+            ]
+          }
+        },
+        "id": "1987138845058736133",
+        "is_identity_verified": false,
+        "location": "1701 LIVE HOUSE",
+        "most_recent_tweet_id": "2127308022871703734",
+        "name": "fuckeveryone",
+        "pinned_tweet_id": "2118717884218355972",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1987138845058736133/1793040484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126512612406112256/nCcqOy6A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 542,
+          "following_count": 273,
+          "like_count": 12951,
+          "listed_count": 0,
+          "media_count": 938,
+          "tweet_count": 6070
+        },
+        "url": "",
+        "username": "maipianaini0930",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-13T08:19:30.000Z",
+        "description": "🦔 @maipianaini0930",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 2,
+                "username": "maipianaini0930"
+              }
+            ]
+          }
+        },
+        "id": "2121155346882592768",
+        "is_identity_verified": false,
+        "location": "圣娼二象性",
+        "most_recent_tweet_id": "2127298297262178557",
+        "name": "剪目虫绮口预言",
+        "pinned_tweet_id": "2121157929265217574",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2121155346882592768/1795439689",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126651267133169664/UWBhBe2n_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114,
+          "following_count": 133,
+          "like_count": 2335,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 224
+        },
+        "url": "",
+        "username": "aixelaisonfire",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
